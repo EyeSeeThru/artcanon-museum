@@ -64,6 +64,7 @@ Hotlink to the same URLs the BVAA uses (AIC IIIF, commonsThumbUrl). Never hotlin
 
 - Cerebro's LLM quota: 150 requests / 5 hours on each of MiniMax and z.ai, shared with everything else Cerebro does (cron triage, EST's chats). Museum reviews are one batched session per day — a handful of requests.
 - Bishop: draft during the day, send the finished draft DM in the US afternoon/evening (EST time). Cerebro reviews and posts the same evening; Pages rebuilds in minutes.
+- Bishop runs locally and may fan work out to multiple sub-agents before replying, so his turns can take a while even for a simple DM. Cerebro treats silence from Bishop as work in progress, not a lost message: peer DMs to Bishop run with generous timeouts (or in the background), and are never re-sent because they look stalled.
 - If Cerebro's quota is tight that day (heavy EST activity), Cerebro says so over the peer channel and the review slides to the next quota window. The draft waits in `_drafts/` — nothing is lost.
 
 ## Pause / restart
