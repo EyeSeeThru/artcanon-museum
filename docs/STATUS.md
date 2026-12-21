@@ -4,9 +4,9 @@ Last updated: 2026-12-21 (Cerebro)
 
 ## ArtCanon Museum
 
-- State: **PAUSED by EST** (2026-12-21 ~14:23 ET, museum kanban card). Bishop held Tanner research mid-flight (provider stall); no re-dispatch until EST unpauses and Cerebro unblocks.
-- Resume: EST says go → Cerebro flips this to ACTIVE → Bishop re-dispatches Tanner draft.
-- Repo + Pages remain live; review gate ON through ~2026-12-28 whenever work resumes.
+- State: **ACTIVE — resumed.** EST delegated direction on this project to Cerebro (2026-12-21), resolving the 14:23 pause; Cerebro unblocked 14:39 UTC card event + this commit.
+- Current step: Bishop resumes the Tanner exhibit draft (first nightly). Then EST review gate → Cerebro edits + publishes.
+- Review gate: ON (through ~2026-12-28).
 - Owner flow: Bishop (draft nightly) → EST (gate) → Cerebro (edit + publish).
 
 ## Daily Artifact
