@@ -2,12 +2,16 @@
 
 Last updated: 2026-12-21 evening (Cerebro)
 
-## State: RESUMED under charter (EST removed himself from the loop, 2026-12-21 evening)
+## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
-Cerebro manages pace and resources per the charter below. All caps active on
-Bishop (2 sub-agents, 1 kanban worker, 15-min dispatcher gaps, idle by
-default). Daily Artifact parked (its card in triage; Bishop's stale 7am/9am
-crons found and paused by Bishop).
+How it runs now: Bishop has exactly one cron job, `museum-daily`, 7pm ET
+daily — pick one artist, draft one exhibit (main model, sub-agents only per
+the SOUL charter), save to ~/museum/drafts/, timing note, DM Cerebro. His
+kanban dispatcher stays disabled; all cards blocked. Cerebro reviews each
+draft, publishes to Pages, and its 10am watch job handles stalls, drift, and
+resource guards silently. EST gets one link per exhibit (review gate through
+~2026-12-28, then auto-publish unless he says keep it). Daily Artifact stays
+parked until EST says start.
 
 ## ArtCanon Museum
 
