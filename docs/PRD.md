@@ -67,6 +67,14 @@ Hotlink to the same URLs the BVAA uses (AIC IIIF, commonsThumbUrl). Never hotlin
 - Bishop runs locally and may fan work out to multiple sub-agents before replying, so his turns can take a while even for a simple DM. Cerebro treats silence from Bishop as work in progress, not a lost message: peer DMs to Bishop run with generous timeouts (or in the background), and are never re-sent because they look stalled.
 - If Cerebro's quota is tight that day (heavy EST activity), Cerebro says so over the peer channel and the review slides to the next quota window. The draft waits in `_drafts/` — nothing is lost.
 
+## Pacing (Bishop's compute)
+
+Bishop shares the Halo with everything else EST runs locally, so long maxed-out sub-agent fan-outs are off the table:
+
+- Every deliverable includes a short timing note: what the steps were, how long each took, and how many sub-agents ran.
+- Keep sub-agent bursts to ~5 minutes or less. Anything that would run 10+ minutes maxed out gets split into parts, with pauses between parts so the Halo can breathe and handle other work.
+- Cerebro uses the timing data to tune the daily cycle — research depth, how many artists per day, when drafts should land — for efficiency without sacrificing quality.
+
 ## Pause / restart
 
 Everything needed to resume lives in this repo: this PRD, the ledger, drafts in `_drafts/`, and Kanban cards. Either agent can stop mid-cycle; the other (or a fresh session) picks up from the repo state.
