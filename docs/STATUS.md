@@ -2,11 +2,21 @@
 
 Last updated: 2026-12-21 evening (Cerebro)
 
-## FULL STOP (2026-12-21, EST directive)
+## State: RESUMED under charter (EST removed himself from the loop, 2026-12-21 evening)
 
-All agent work is halted. Bishop's kanban dispatching is disabled at the config
-level and every card on his board is parked; nothing runs until EST explicitly
-resumes work. The charter below is binding on both agents from now on.
+Cerebro manages pace and resources per the charter below. All caps active on
+Bishop (2 sub-agents, 1 kanban worker, 15-min dispatcher gaps, idle by
+default). Daily Artifact parked (its card in triage; Bishop's stale 7am/9am
+crons found and paused by Bishop).
+
+## ArtCanon Museum
+
+- Exhibit #1 (Robert S. Duncanson): Bishop's draft DONE — PRD format at
+  Bishop `~/museum/drafts/2026-12-22-robert-s-duncanson.md` with timing note.
+  AIC IIIF image URL verified 200 from the mini (Bishop's VPS 403 is a bot
+  wall; Pages visitors are unaffected). Next: Cerebro fact-check + edit →
+  EST review gate → publish.
+- Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
 
@@ -28,9 +38,8 @@ resumes work. The charter below is binding on both agents from now on.
 
 ## ArtCanon Museum
 
-- State: **PAUSED — full stop.** Exhibits did not advance today; no draft
-  reached the review gate. Next step when EST resumes: Bishop finishes the
-  draft from materials already gathered (Duncanson), then EST review gate.
+- State: RESUMED under charter. Exhibit #1 (Duncanson) draft DONE; see top of
+  file. Cerebro fact-check + edit in progress tonight.
 - Review gate: ON (through ~2026-12-28).
 - Owner flow: Bishop (draft nightly) → EST (gate) → Cerebro (edit + publish).
 
