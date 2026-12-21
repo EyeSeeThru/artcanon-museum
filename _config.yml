@@ -1,0 +1,8 @@
+title: ArtCanon Museum
+description: Black Visual Artists Archive
+collections:
+  exhibits:
+    output: true
+    permalink: /exhibits/:path/
+permalink: pretty
+markdown: kramdown

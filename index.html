@@ -1,0 +1,37 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} — a daily exhibit</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-weight:600; letter-spacing:-0.02em; }
+  .accent { color:#e5484d; }
+  .muted { color:#8a8a8a; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul { list-style:none; padding:0; }
+  li { padding:14px 0; border-bottom:1px solid #1e1e1e; }
+  .date { color:#8a8a8a; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>{{ site.title }} <span class="accent">/</span> <span class="muted">a daily exhibit</span></h1>
+  <p class="muted">One Black artist, every day. Drawn from the {{ site.description }} and the open web.</p>
+  <ul>
+  {% assign exhibits = site.exhibits | sort: "date" | reverse %}
+  {% for e in exhibits %}
+    <li><a href="{{ e.url }}">{{ e.title }}</a><br>
+      <span class="date">{{ e.date | date: "%B %-d, %Y" }}</span></li>
+  {% endfor %}
+  </ul>
+  {% if exhibits.size == 0 %}<p class="muted">First exhibit coming soon.</p>{% endif %}
+</div>
+</body>
+</html>

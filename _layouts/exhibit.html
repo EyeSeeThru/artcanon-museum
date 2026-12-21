@@ -1,0 +1,33 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} — {{ site.title }}</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  header a { color:#8a8a8a; text-decoration:none; font-size:14px; }
+  header a:hover { color:#e5484d; }
+  h1 { font-weight:600; letter-spacing:-0.02em; line-height:1.2; }
+  .accent { color:#e5484d; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  img { max-width:100%; border:1px solid #222; }
+  .meta { color:#8a8a8a; font-size:14px; }
+  figure { margin:24px 0; }
+  figcaption { color:#8a8a8a; font-size:13px; margin-top:8px; }
+  ul { list-style:none; padding:0; }
+  li { padding:12px 0; border-bottom:1px solid #1e1e1e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a href="{{ "/" | relative_url }}">← {{ site.title }}</a></header>
+  {{ content }}
+</div>
+</body>
+</html>
