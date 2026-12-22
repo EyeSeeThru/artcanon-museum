@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-21 evening (Cerebro)
+Last updated: 2026-12-22 10:30 ET (Cerebro watch)
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
@@ -25,11 +25,17 @@ refused to write a concept today.
 
 ## ArtCanon Museum
 
-- Exhibit #1 (Robert S. Duncanson): Bishop's draft DONE — PRD format at
-  Bishop `~/museum/drafts/2026-12-22-robert-s-duncanson.md` with timing note.
-  AIC IIIF image URL verified 200 from the mini (Bishop's VPS 403 is a bot
-  wall; Pages visitors are unaffected). Next: Cerebro fact-check + edit →
-  EST review gate → publish.
+- Exhibit #1 (Henry Ossawa Tanner, 2026-12-21) PUBLISHED —
+  https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-21-henry-ossawa-tanner/
+  (verified 200; hero image served from repo assets/; two-source fact-check:
+  White House first-painting claim via whitehousehistory.org, Lazarus medal
+  via Sartle + Musée d'Orsay).
+- Exhibit #2 (Robert S. Duncanson, 2026-12-22) PUBLISHED —
+  https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-22-robert-s-duncanson/
+  (Bishop's draft, editor pass: exhibit layout frontmatter added, wording
+  kept; image URLs verified 200; facts checked against SAAM artist record).
+- LEDGER started (exhibits/LEDGER.md, 2 entries). Next: tonight's 7pm
+  museum-daily → exhibit #3.
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
