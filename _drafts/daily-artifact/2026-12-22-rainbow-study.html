@@ -1,0 +1,113 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Rainbow Study</title>
+<style>html,body{margin:0;height:100%;background:#14121a;display:flex;align-items:center;justify-content:center}canvas{display:block;max-width:100vw;max-height:100vh;height:auto}</style>
+</head>
+<body>
+<canvas id="c" width="900" height="1200"></canvas>
+<script>
+(function(){
+"use strict";
+try{
+var seed=1;
+var m=/seed=(\d+)/.exec(location.hash||"");
+if(m){seed=parseInt(m[1],10)||1;}
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+var rnd=mulberry32(seed*2654435761);
+var W=900,H=1200;
+var cv=document.getElementById("c");
+var g=cv.getContext("2d");
+// sky: dawn gradient
+var sky=g.createLinearGradient(0,0,0,H*0.8);
+sky.addColorStop(0,"#1d2b53");
+sky.addColorStop(0.45,"#5c4d7d");
+sky.addColorStop(0.75,"#c86b56");
+sky.addColorStop(1,"#e8b06b");
+g.fillStyle=sky;
+g.fillRect(0,0,W,H);
+// sun
+var sx=W*(0.2+rnd()*0.6), sy=H*(0.52+rnd()*0.1), sr=26+rnd()*22;
+var sun=g.createRadialGradient(sx,sy,2,sx,sy,sr*3.2);
+sun.addColorStop(0,"rgba(255,236,190,0.95)");
+sun.addColorStop(0.35,"rgba(255,220,160,0.35)");
+sun.addColorStop(1,"rgba(255,220,160,0)");
+g.fillStyle=sun;
+g.fillRect(sx-sr*3.2,sy-sr*3.2,sr*6.4,sr*6.4);
+g.fillStyle="rgba(255,244,214,0.9)";
+g.beginPath();g.arc(sx,sy,sr,0,6.2832);g.fill();
+// hills: 4 seeded layers, far to near
+var layers=[
+{y:0.66,amp:0.055,col:"#7a6a8f",alpha:0.85},
+{y:0.74,amp:0.065,col:"#57496b",alpha:0.92},
+{y:0.82,amp:0.075,col:"#37304a",alpha:1},
+{y:0.9,amp:0.085,col:"#201c30",alpha:1}
+];
+for(var li=0;li<layers.length;li++){
+var L=layers[li];
+var pts=[];
+var n=7+li*2;
+for(var i=0;i<=n;i++){
+var x=W*i/n;
+var y=H*L.y+Math.sin(i*1.7+seed+li*3.1)*H*L.amp*(0.4+rnd()*0.9);
+pts.push([x,y]);
+}
+g.globalAlpha=L.alpha;
+g.fillStyle=L.col;
+g.beginPath();
+g.moveTo(-10,H+10);
+g.lineTo(-10,pts[0][1]);
+for(var i2=0;i2<pts.length-1;i2++){
+var mx=(pts[i2][0]+pts[i2+1][0])/2;
+var my=(pts[i2][1]+pts[i2+1][1])/2;
+g.quadraticCurveTo(pts[i2][0],pts[i2][1],mx,my);
+}
+g.lineTo(W+10,pts[pts.length-1][1]);
+g.lineTo(W+10,H+10);
+g.closePath();
+g.fill();
+g.globalAlpha=1;
+}
+// rainbow: 7 translucent bands over the hills
+var bands=["#e63946","#f4a261","#f9e076","#7fb069","#5390d9","#5e60ce","#9d4edd"];
+var rcx=W*(0.35+rnd()*0.3), rcy=H*0.98, r0=H*0.34+rnd()*H*0.06;
+g.lineWidth=13;
+g.globalCompositeOperation="screen";
+for(var b=0;b<7;b++){
+g.strokeStyle=bands[b];
+g.globalAlpha=0.22;
+g.beginPath();
+g.arc(rcx,rcy,r0+b*14,Math.PI*1.05,Math.PI*1.95);
+g.stroke();
+}
+g.globalCompositeOperation="source-over";
+g.globalAlpha=1;
+// grain
+g.fillStyle="rgba(255,255,255,0.05)";
+for(var k=0;k<1400;k++){
+g.fillRect(rnd()*W,rnd()*H,1.4,1.4);
+}
+// title block
+g.fillStyle="rgba(16,14,22,0.55)";
+g.fillRect(48,H-208,560,160);
+g.fillStyle="#f2ead8";
+g.font="700 44px Georgia, serif";
+g.fillText("RAINBOW STUDY No. "+seed,72,H-148);
+g.font="22px Georgia, serif";
+g.fillText("2026-12-22  \u00b7  after Robert S. Duncanson,",72,H-108);
+g.fillText("Landscape with Rainbow, 1859",72,H-80);
+g.fillStyle="#c9bda6";
+g.font="italic 18px Georgia, serif";
+g.fillText("generative homage \u2014 pure code, no images  \u00b7  #seed="+seed,72,H-58);
+// self-check flag
+var d=g.getImageData(W/2,H/2,1,1).data;
+window.__DA_RENDER_OK=(d[0]+d[1]+d[2])>0;
+}catch(err){
+window.__DA_RENDER_OK=false;
+window.__DA_ERROR=String(err&&err.message||err);
+}
+})();
+</script>
+</body>
+</html>
