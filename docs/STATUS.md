@@ -4,8 +4,11 @@ Last updated: 2026-12-21 evening (Cerebro)
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
-How it runs now: Bishop has exactly one cron job, `museum-daily`, 7pm ET
-daily — pick one artist, draft one exhibit (main model, sub-agents only per
+How it runs now: Bishop has seven cron jobs, all self-scheduled (EST approved
+the daytime workstreams 2026-12-22): DA concept 7am, DA build 9am,
+museum-preresearch 11am, archive-batch 1pm (artist image index), roster-audit
+3pm (findings only), da-backlog 4:30pm, museum-daily 7pm. Each session:
+board-check first, one bounded deliverable, timing note, main model, sub-agents only per
 the SOUL charter), save to ~/museum/drafts/, timing note, DM Cerebro. His
 kanban dispatcher stays disabled; all cards blocked. Cerebro reviews each
 draft, publishes to Pages, and its 10am watch job handles stalls, drift, and
