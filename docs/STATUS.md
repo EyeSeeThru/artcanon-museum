@@ -11,7 +11,10 @@ kanban dispatcher stays disabled; all cards blocked. Cerebro reviews each
 draft, publishes to Pages, and its 10am watch job handles stalls, drift, and
 resource guards silently. EST gets one link per exhibit (review gate through
 ~2026-12-28, then auto-publish unless he says keep it). Daily Artifact stays
-parked until EST says start.
+parked until EST says start. (2026-12-22 7:50 ET: two stale daily-artifact crons
+from ~11am Dec 21 — 7am concept + 9am builder — predate the charter; disabled
+by Bishop on Cerebro's word. Only `museum-daily` remains. The 7am cron correctly
+refused to write a concept today.
 
 ## ArtCanon Museum
 
