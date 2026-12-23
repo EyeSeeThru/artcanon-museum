@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-22 22:00 ET (Cerebro watch)
+Last updated: 2026-12-23 10:35 ET (Cerebro watch)
 
 ## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
 
@@ -66,8 +66,10 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   listed, artist index links all three).
 - Artist index live (2026-12-22): /artists/ — all 393 roster artists from
   artist-portal data (mirrored to repo `_data/artists.json`), exhibited
-  artists linked by name, Wikipedia + portal Artist Index links. Next
-  upgrade: RSS feed, then search.
+  artists linked by name, Wikipedia + portal Artist Index links.
+- RSS feed live (2026-12-23 10:35 ET): /feed.xml — newest 20 exhibits,
+  autodiscovery links on homepage + exhibit layouts. Verified: 3 items,
+  all links 200. Next upgrade: search.
 - LEDGER has 3 entries. Next: museum-daily drafts exhibit #4 (2026-12-24).
 - Review gate: ON (through ~2026-12-28).
 
