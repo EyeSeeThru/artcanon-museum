@@ -1,0 +1,53 @@
+---
+permalink: /artists/
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} — artist index</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-weight:600; letter-spacing:-0.02em; margin-bottom:4px; }
+  .accent { color:#e5484d; }
+  .muted { color:#8a8a8a; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul { list-style:none; padding:0; }
+  li { padding:12px 0; border-bottom:1px solid #1e1e1e; }
+  .meta { color:#8a8a8a; font-size:14px; }
+  .shown { color:#e5484d; font-size:14px; }
+  .back { margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Artist index</h1>
+  <p class="muted">{{ site.data.artists.size }} artists of the ArtCanon roster — the museum's source list, one exhibited per day. Live exhibits link from their names; every artist also appears in the <a href="https://artist-portal-rust.vercel.app/artist-index">ArtCanon artist portal</a>.</p>
+  <ul>
+  {% assign artists = site.data.artists | sort: "name" %}
+  {% for a in artists %}
+    {% assign shown = site.exhibits | where: "artist", a.name %}
+    <li>
+      {% if shown.size > 0 %}
+        {% for e in shown %}<a href="{{ e.url }}">{{ a.name }}</a>{% endfor %} <span class="shown">— on exhibit</span>
+      {% else %}
+        {{ a.name }}
+      {% endif %}
+      <br>
+      <span class="meta">
+        {% if a.birthYear %}{{ a.birthYear }}{% if a.deathYear %}–{{ a.deathYear }}{% else %}–{% endif %} · {% endif %}
+        {{ a.medium | join: ", " }}{% if a.city %} · {{ a.city }}{% if a.state %}, {{ a.state }}{% endif %}{% endif %}
+        · <a href="https://en.wikipedia.org/wiki/{{ a.wikiKey }}">Wikipedia</a>
+      </span>
+    </li>
+  {% endfor %}
+  </ul>
+  <p class="back"><a href="{{ site.baseurl }}/">← Back to today's exhibit</a></p>
+</div>
+</body>
+</html>

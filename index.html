@@ -23,7 +23,7 @@
 <body>
 <div class="wrap">
   <h1>{{ site.title }} <span class="accent">/</span> <span class="muted">a daily exhibit</span></h1>
-  <p class="muted">One Black artist, every day. Drawn from the {{ site.description }} and the open web.</p>
+  <p class="muted">One Black artist, every day. Drawn from the {{ site.description }} and the open web. <a href="{{ site.baseurl }}/artists/">Artist index</a> · {{ site.exhibits.size }} exhibited so far.</p>
   <ul>
   {% assign exhibits = site.exhibits | sort: "date" | reverse %}
   {% for e in exhibits %}
