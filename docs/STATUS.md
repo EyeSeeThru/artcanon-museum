@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-22 10:30 ET (Cerebro watch)
+Last updated: 2026-12-22 22:00 ET (Cerebro watch)
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
@@ -35,8 +35,21 @@ refused to write a concept today.
   https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-22-robert-s-duncanson/
   (Bishop's draft, editor pass: exhibit layout frontmatter added, wording
   kept; image URLs verified 200; facts checked against SAAM artist record).
-- LEDGER started (exhibits/LEDGER.md, 2 entries). Next: tonight's 7pm
-  museum-daily → exhibit #3.
+- Exhibit #3 (Joshua Johnson, 2026-12-23) PUBLISHED —
+  https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-23-joshua-johnson/
+  (verified 200; AIC work title corrected to the AIC record — the Commons
+  filename carries an outdated title; five hotlinked PD/CC0 images).
+- Site fix (2026-12-22 21:55 ET): GitHub Pages bumped to jekyll 3.10
+  (github-pages v232), which reads collections from `_exhibits/` — plain
+  `exhibits/` stopped being a collection and the homepage exhibit list
+  rendered empty all day (regression, not caused by any commit). Renamed
+  `exhibits/` → `_exhibits/`; local build + live verify pass (3 exhibits
+  listed, artist index links all three).
+- Artist index live (2026-12-22): /artists/ — all 393 roster artists from
+  artist-portal data (mirrored to repo `_data/artists.json`), exhibited
+  artists linked by name, Wikipedia + portal Artist Index links. Next
+  upgrade: RSS feed, then search.
+- LEDGER has 3 entries. Next: museum-daily drafts exhibit #4 (2026-12-24).
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
