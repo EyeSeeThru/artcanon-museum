@@ -1,6 +1,6 @@
 # Daily Artifact — STATE (live)
 
-Last updated: 2026-12-23 ~11:00 ET (Cerebro)
+Last updated: 2026-12-23 ~13:30 ET (Cerebro)
 
 - Status: ACTIVE. Day index 1 — 2026-12-23.
 - Concept: "The Missing Sketch" — three-line noir, committed
@@ -16,9 +16,13 @@ Last updated: 2026-12-23 ~11:00 ET (Cerebro)
   pieces/2026-12-23-the-missing-sketch/ (commit da1d153). EST keep/kill pending.
 - Day 0 note: Rainbow Study No. 1 also now lives in the private repo
   (pieces/2026-12-22-rainbow-study-no-1/, commit 3736290).
-- PIECE 2 of 2 (quota day 1): "Palette Catch" — tiny HTML game, concept
-  committed (`_drafts/daily-artifact/2026-12-23-piece2.md`). Builder Cerebro,
-  build due 13:00 ET; editor pass 21:00 ET. Palette rule: 3 non-rainbow colors
-  per round, structural no-rainbow constraint per EST.
+- PIECE 2 of 2 (quota day 1): "Palette Catch" — BUILD DELIVERED
+  (`_drafts/daily-artifact/2026-12-23-palette-catch.html`, 6.9KB). Verified in
+  headless: renders clean, spawn loop fires, dt-based fall (frame-rate
+  independent), restart resets score, seeds 1/2/3 use different non-rainbow
+  palettes, 0 console errors, 0 external requests. No rainbow motifs (3-color
+  rotation: INK/OCHRE/MOSS, UMBER/SLATE/OLIVE, NAVY/CLAY/FERN, PLUM-BROWN/
+  TEAL-DARK/WHEAT, RUST/DUSK-BLUE/SAGE). Editor pass 21:00 ET → private repo
+  on pass. Day-1 quota 2/2 complete pending EST keep/kill on both.
 - Finals: private repo EyeSeeThru/daily-artifact on review pass; drafts stay here.
 - EST: keep / kill. Kills → vault `Second Brain/Collab/daily-artifact/graveyard.md`.
