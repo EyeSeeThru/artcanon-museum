@@ -1,0 +1,22 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ArtCanon Museum — Daily Exhibits</title>
+    <link>https://eyeseethru.github.io/artcanon-museum/</link>
+    <description>Black Visual Artists Archive — one exhibit per day</description>
+    <last-build-date>{{ site.time | date_to_rfc822 }}</last-build-date>
+    {% assign sorted = site.exhibits | sort: "date" | reverse %}
+    {% for e in sorted limit:20 %}
+    <item>
+      <title>{{ e.title | xml_escape }}</title>
+      <link>https://eyeseethru.github.io/artcanon-museum{{ e.url }}</link>
+      <guid isPermaLink="true">https://eyeseethru.github.io/artcanon-museum{{ e.url }}</guid>
+      <pubDate>{{ e.date | date_to_rfc822 }}</pubDate>
+      <description>{{ e.content | strip_html | normalize_whitespace | xml_escape | truncate: 400 }}</description>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>
