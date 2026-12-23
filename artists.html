@@ -27,7 +27,7 @@ permalink: /artists/
 <body>
 <div class="wrap">
   <h1>Artist index</h1>
-  <p class="muted">{{ site.data.artists.size }} artists of the ArtCanon roster — the museum's source list, one exhibited per day. Live exhibits link from their names; every artist also appears in the <a href="https://artist-portal-rust.vercel.app/artist-index">ArtCanon artist portal</a>. [debug: exhibits={{ site.exhibits.size }}]</p>
+  <p class="muted">{{ site.data.artists.size }} artists of the ArtCanon roster — the museum's source list, one exhibited per day. Live exhibits link from their names; every artist also appears in the <a href="https://artist-portal-rust.vercel.app/artist-index">ArtCanon artist portal</a>.</p>
   <ul>
   {% assign artists = site.data.artists | sort: "name" %}
   {% for a in artists %}
