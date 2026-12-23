@@ -2,6 +2,13 @@
 
 Last updated: 2026-12-22 22:00 ET (Cerebro watch)
 
+## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
+
+Bishop: overnight batch pre-research (4+ artists into ~/museum/prep/), exhibit draft 1 at 11am,
+exhibit draft 2 at 7pm (both from the prep queue, each DM'd to Cerebro). DA: piece 1 concept 7am
+build 9am, piece 2 concept 11am build 1pm, each DM'd to Cerebro. Cerebro reviews and publishes.
+Full schedule on Bishop's standing kanban card t_f4ecb74c.
+
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
 How it runs now: Bishop has eleven cron jobs (added progressively; daytime workstreams approved 2026-12-22: reading-digest 10:15am, portal-study 8:30pm,
