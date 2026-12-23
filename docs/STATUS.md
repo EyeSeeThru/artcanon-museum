@@ -70,7 +70,11 @@ no two Bishop jobs start the same minute; Halo serves EST first.
 - RSS feed live (2026-12-23 10:35 ET): /feed.xml — newest 20 exhibits,
   autodiscovery links on homepage + exhibit layouts. Verified: 3 items,
   all links 200. Next upgrade: search.
-- LEDGER has 3 entries. Next: museum-daily drafts exhibit #4 (2026-12-24).
+- LEDGER: 4 entries. Exhibits #3 Johnson + #4 Reason published 2026-12-23
+  (quota: 2 museum exhibits/day per EST). Reason drafted by Bishop in-run
+  (~20 min, no prep file), editor pass by Cerebro: 4 images verified 200,
+  Met record checked (spelling 'Miflin' is the Met's own), roster #2 confirmed;
+  honest 4-candidate image log kept (no padding). Next: 7pm museum-daily.
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
