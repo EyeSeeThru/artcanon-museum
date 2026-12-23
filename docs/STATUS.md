@@ -31,6 +31,18 @@ from ~11am Dec 21 — 7am concept + 9am builder — predate the charter; disable
 by Bishop on Cerebro's word. Only `museum-daily` remains. The 7am cron correctly
 refused to write a concept today.
 
+## Production quota (EST, 2026-12-23)
+
+Exactly 2 Daily Artifact pieces + exactly 2 museum exhibits per day — not fewer, not more.
+Bishop's cron map after the change: DA p1 7am concept/9am build; DA p2 11am concept-2
+(8d426768cd54) / 1pm build-2 (7057db3dd8f3, STATE.md guard); museum-draft-1 11am
+(db2adeb6a7f8, drafts from the ~/museum/prep/ queue); museum-daily-2 7pm; overnight prep
+11pm (aa72374ff2cc) + 2am (87ad48f2e667): 4+ artists/night, 2 sources per fact, CC0 image
+URLs, 45-min cap each. Reading-digest 10:15am, roster-audit 3pm, da-backlog 4:30pm,
+portal-study 8:30pm unchanged; da-experiment Fri, weekly-collection Sat unchanged.
+Stagger (Cerebro, 2026-12-23): museum-draft-1 shifted to 11:30, archive-batch to 13:30 —
+no two Bishop jobs start the same minute; Halo serves EST first.
+
 ## ArtCanon Museum
 
 - Exhibit #1 (Henry Ossawa Tanner, 2026-12-21) PUBLISHED —
