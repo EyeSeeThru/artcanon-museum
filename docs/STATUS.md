@@ -4,7 +4,8 @@ Last updated: 2026-12-22 10:30 ET (Cerebro watch)
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
-How it runs now: Bishop has seven cron jobs, all self-scheduled (EST approved
+How it runs now: Bishop has eleven cron jobs (added progressively; daytime workstreams approved 2026-12-22: reading-digest 10:15am, portal-study 8:30pm,
+da-experiment Fri 2pm, weekly-collection Sat 2pm), all self-scheduled (EST approved
 the daytime workstreams 2026-12-22): DA concept 7am, DA build 9am,
 museum-preresearch 11am, archive-batch 1pm (artist image index), roster-audit
 3pm (findings only), da-backlog 4:30pm, museum-daily 7pm. Each session:
