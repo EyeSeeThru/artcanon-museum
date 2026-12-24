@@ -8,6 +8,11 @@ life: "1816–1898"
 
 Patrick Henry Reason (born Patrice Rison, March 17, 1816 – August 12, 1898) was one of the earliest African-American engravers and lithographers in the United States, active in New York from the 1830s until he moved to Cleveland in 1869. Trained as an engraver and self-published across anti-slavery books, journals, and sheet music, his prints carried the abolitionist cause into print — and his career, cut short in its New York phase by firms that refused to work with a Black artist, is a founding case of Black professional artistry in America.
 
+<figure>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Patrick_Reason_%28crop%29.jpg" alt="Studio portrait of Patrick H. Reason, c. 1890s, Pifer and Becker, Cleveland">
+  <figcaption>Patrick H. Reason, c. 1890s — studio portrait by Pifer &amp; Becker, Cleveland. This is a photograph <em>of</em> the artist, not a work by him (his only known photographic portrait). Public domain (Wikimedia Commons).</figcaption>
+</figure>
+
 ## Life
 
 Reason was born in New York City on March 17, 1816, one of four children of Michel Rison, native to St. Anne Island, Guadeloupe, and Elizabeth Melville, native to Saint-Domingue (the French colony that became Haiti). He was baptized Patrice Rison in April 1816 at St. Peter's Catholic Church. With his brothers Elver and Charles L. Reason he attended New York's African Free School; at age 13 his drawing of the school building was engraved for the frontispiece of Charles C. Andrews's *History of the New-York African Free-Schools* (1830). In 1833 he was apprenticed to Stephen Henry Gimber (1806–1862), an English engraver and lithographer in the city; by 1835 he had turned to portraiture, and over the next fifteen years became a widely published artist whose works appeared in periodicals and as frontispieces in books, especially slave narratives. He worked for Harper's and other New York publishers and did some engraving for the government, though firms often refused to hire him because their engravers would not work with him because of his race.
@@ -31,11 +36,6 @@ In 1862 Reason married Esther Cunningham (1835–1920) of Leeds, England. Their 
 <figure>
   <img src="https://images.metmuseum.org/CRDImages/dp/web-large/DP-21750-001.jpg" alt="George Miflin Dallas, engraving by Patrick Reason">
   <figcaption>Patrick Reason. <em>George Miflin Dallas, from the United States Magazine &amp; Democratic Review</em>, 1841–53 (the Met record's spelling; usually "Mifflin"). The Metropolitan Museum of Art, New York (object 372044). Open access, CC0.</figcaption>
-</figure>
-
-<figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Patrick_Reason_%28crop%29.jpg" alt="Studio portrait of Patrick H. Reason, c. 1890s, Pifer and Becker, Cleveland">
-  <figcaption>Studio portrait of Patrick H. Reason, c. 1890s. Pifer &amp; Becker, Cleveland. Public domain (Wikimedia Commons).</figcaption>
 </figure>
 
 Also recorded, no reproducible image located in approved sources: frontispiece portrait for Henry Bibb's 1849 autobiography (an 1840 lithograph portrait of Bibb is also attributed to Reason); portrait of U.S. Senator Benjamin Tappan, 1840; coffin plate of Daniel Webster.
