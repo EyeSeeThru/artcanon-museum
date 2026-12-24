@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-23 21:40 ET (Cerebro watch)
+Last updated: 2026-12-24 14:35 ET (Cerebro watch, 2:30pm run)
 
 ## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
 
@@ -29,7 +29,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 |---|---------|-------|-------|--------|
 | 1 | Standing direction card (canonical) | Bishop board, card `t_778bc22e` (`/home/bishop/.hermes/kanban.db`) | Cerebro writes, Bishop reads | `ssh vps "sudo -u bishop -i hermes kanban comment t_778bc22e '<text>'"` |
 | 2 | Cerebro kanban (mini) | `~/.hermes/kanban.db` | Cerebro | local |
-| 3 | Bishop crons (16 jobs) | VPS `hermes cron list` / `~/.hermes/cron/jobs.json` | Bishop runs, Cerebro may edit | `ssh vps "sudo -u bishop -i hermes cron edit <id> --prompt ..."` |
+| 3 | Bishop crons (18 jobs) | VPS `hermes cron list` / `~/.hermes/cron/jobs.json` | Bishop runs, Cerebro may edit | `ssh vps "sudo -u bishop -i hermes cron edit <id> --prompt ..."` |
 | 4 | Cerebro check-in cron | mini job `8980e0a099bf` (30 6,10,14,21 * * *) | Cerebro | `hermes cron edit 8980e0a099bf` |
 | 5 | Feedback sweep cron | mini job `28b777732ac8` (0 */2 * * *) | Cerebro | `hermes cron edit 28b777732ac8` |
 | 6 | Bishop skills (5) | VPS `~/.hermes/skills/` | Cerebro writes, Bishop loads | ssh + sudo -u bishop |
@@ -131,6 +131,13 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   prep-queue-to-exhibit run; editor pass: 6 images verified 200, facts checked
   against Wikipedia/SAAM/NPS/MMFA/Crystal Bridges, date splits resolved in-text,
   CC BY-SA exclusions documented. Tonight's 7pm slot → 12-25 exhibit #1 of 2.
+- DA day 2 (2026-12-24) closed 2/2: piece 1 Museum of Ordinary Things
+  (77ad59b), piece 2 Prep Linter (68acf34) — first useful-slot piece under
+  EST's 12-24 scope rule; both pushed to the private repo, EST keep/kill
+  pending on Deliverables.md. Bishop's linter found 8/9 prep files HOLD;
+  his 5 proposed cron-prompt edits await EST's go (Deliverables.md).
+  Bishop cron count now 18: throughput-weekly added by EST via Telegram
+  2026-12-24 (no-agent script, Sundays 8am, not touched by Cerebro).
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
