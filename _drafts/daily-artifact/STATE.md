@@ -48,8 +48,12 @@ Last updated: 2026-12-24 (Cerebro, editor pass)
 - DAY 2, PIECE 2 (PIVOT per EST's 12-24 scope update — one useful piece/day):
   "Prep Linter" — QA tool for ~/museum/prep/*.md against pipeline fact-discipline
   rules (2+ sources per fact unless SINGLE, CC0/PD tags + URLs on image
-  candidates, required sections). Bishop build, delivered ~13:05 ET. Awaiting
-  full text DM → commit to _drafts/daily-artifact/2026-12-24-prep-linter.html.
+  candidates, required sections). Bishop build, delivered ~13:05 ET. Awaiting full text DM → now FILED:
+  `_drafts/daily-artifact/2026-12-24-prep-linter.html` (12.6KB). Cerebro-verified
+  headless: sample prep -> OK FOR PRESS (3 facts/1 SINGLE/1 candidate/2 sources);
+  empty input -> graceful HOLD; garbage -> HOLD with 7 findings; deterministic;
+  0 console errors; 0 network calls (URL checks are presence-only). Final to
+  private repo on concept-note completion.
 - "Black Light" (Edmonia Lewis zine, backlog #5) DEFERRED to backlog — concept
   note stays at _drafts/daily-artifact/2026-12-24-piece2.md as a ready-to-build
   slot-5 concept for a future creative day.

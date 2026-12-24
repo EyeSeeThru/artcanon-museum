@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prep Linter — museum prep-queue QA</title>
+<style>
+:root{--paper:#f5efe2;--card:#fbf7ee;--ink:#211d17;--acc:#a8762a;--rule:#d8cdb8;--mute:#6f6656}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink)}
+body{font:16px/1.55 Georgia,'Times New Roman',serif}
+.wrap{max-width:880px;margin:0 auto;padding:26px 20px 44px}
+header{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);padding:14px 0 12px;margin-bottom:22px}
+h1{margin:0;font-size:30px;letter-spacing:.14em;font-weight:700}
+.sub{margin:6px 0 0;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--rule);padding:16px;margin-bottom:18px}
+.card h2{margin:0 0 10px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+textarea{width:100%;min-height:170px;max-width:100%;background:var(--card);border:1px solid var(--rule);padding:10px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+button{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:6px 14px;font:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+button:hover{background:var(--ink);color:var(--paper)}
+input[type=file]{font:12px ui-monospace,Menlo,monospace;max-width:100%}
+.stamp{display:inline-block;border:3px double var(--ink);padding:6px 16px;font-size:17px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;transform:rotate(-1.2deg)}
+.stamp.flags{border-color:var(--acc);color:var(--acc)}
+.chips{margin-top:12px}
+.chip{display:inline-block;border:1px solid var(--rule);background:var(--card);padding:2px 9px;margin:0 6px 6px 0;font:12px ui-monospace,Menlo,monospace;color:var(--mute)}
+.chip b{color:var(--ink)}
+ul.findings{list-style:none;margin:12px 0 0;padding:0}
+ul.findings li{border-top:1px solid var(--rule);padding:8px 0;font-size:14px}
+.ln{font:12px ui-monospace,Menlo,monospace;color:var(--mute);margin-right:10px}
+.quote{display:block;font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--mute);margin-top:3px;word-break:break-word}
+.ok{border-top:1px solid var(--rule);padding:8px 0;font-size:14px;color:var(--mute)}
+details{margin-top:14px;font-size:13px;color:var(--mute)}
+details code{font:12px ui-monospace,Menlo,monospace}
+footer{border-top:1px solid var(--ink);margin-top:26px;padding-top:10px;font-size:12px;color:var(--mute);letter-spacing:.04em}
+@media (max-width:520px){.wrap{padding:18px 12px 32px}h1{font-size:22px}.stamp{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>PREP LINTER</h1>
+  <p class="sub">Museum prep-queue QA &middot; fact-discipline check &middot; two sources per fact</p>
+</header>
+
+<section class="card">
+  <h2>Input</h2>
+  <textarea id="src" placeholder="Paste a prep file (~/museum/prep/*.md) here&hellip;" spellcheck="false"></textarea>
+  <div class="row">
+    <button id="lint">Lint</button>
+    <button id="sample">Load sample</button>
+    <button id="clear">Clear</button>
+    <input type="file" id="file" accept=".md,.markdown,.text,text/plain,text/markdown">
+  </div>
+  <details>
+    <summary>What gets checked</summary>
+    <p>1. Title line <code># Artist &mdash; prep research</code>. 2. <code>Roster id:</code> line.
+    3. Required sections: Bio facts, Key works, Image candidates, Context, Sources.
+    4. Every bio-fact bullet has a <code>Sources:</code> marker with 2+ entries (parenthetical
+    asides stripped before counting) unless flagged <code>SINGLE</code>.
+    5. Every numbered image candidate carries a CC0/PD tag and an http(s) URL.
+    6. Sources section holds numbered URLs; Context paragraph non-empty.</p>
+  </details>
+</section>
+
+<section class="card" id="report" hidden>
+  <h2>Report</h2>
+  <div id="stamp"></div>
+  <div class="chips" id="chips"></div>
+  <div id="findings"></div>
+  <div class="row"><button id="copy">Copy summary</button></div>
+  <textarea id="summary" readonly hidden style="min-height:90px;margin-top:10px"></textarea>
+</section>
+
+<footer>Prep Linter v1 &middot; 2026-12-24 &middot; Daily Artifact piece 2 (useful slot) &middot; deterministic: same input, same report &middot; zero network at runtime</footer>
+</div>
+
+<script>
+(function(){
+"use strict";
+try{
+var SAMPLE = [
+"# Test Artist — prep research",
+"Roster id: test-artist (roster #999 of 999) | Sculpture | Nowhere, XX",
+"Prepped: 2026-12-24, 02:00–02:01 ET (sample for the linter).",
+"",
+"## Bio facts (2+ sources each unless flagged)",
+"- Born 1901 in Nowhere; died 1968. Sources: Wikipedia (en.wikipedia.org/wiki/Test_Artist); Smithsonian (americanart.si.edu/artist/test-artist).",
+"- Studied clay modeling as a child; first exhibit 1922. Sources: Wikipedia; Smithsonian.",
+"- Received the Example Prize in 1930. Source: Wikipedia — SINGLE, flag.",
+"",
+"## Key works",
+"- Example Bust (1930)",
+"",
+"## Image candidates (Wikimedia-hosted PD/CC0; all verified 200 OK)",
+"1. Test Artist - Example Bust - 1930.jpg (PD, museum photo) — 200 — https://commons.wikimedia.org/wiki/Special:FilePath/Test_Artist.jpg?width=1200",
+"",
+"## Context (one paragraph)",
+"Test Artist (1901–1968) worked in clay and bronze, best known for the Example Bust of 1930. This sample file exists so the linter can be demonstrated without touching a real prep queue.",
+"",
+"## Sources",
+"1. https://en.wikipedia.org/wiki/Test_Artist",
+"2. https://americanart.si.edu/artist/test-artist"
+].join("\n");
+
+function stripParens(s){var prev;do{prev=s;s=s.replace(/\([^()]*\)/g,"");}while(s!==prev);return s;}
+
+function lint(text){
+  var findings=[],stats={facts:0,flagged:0,candidates:0,sources:0};
+  var lines=String(text==null?"":text).split(/\r?\n/);
+  if(!text||!String(text).trim()){
+    findings.push({level:"fail",line:0,msg:"empty input — paste a prep file (.md) to lint"});
+    return {verdict:"HOLD — FIXES NEEDED",stats:stats,findings:findings};
+  }
+  var first=-1;for(var i=0;i<lines.length;i++){if(lines[i].trim()){first=i;break;}}
+  if(first===-1||!/^#\s+/.test(lines[first].trim())){
+    findings.push({level:"fail",line:first+1,msg:"missing title line — first line should be \"# Artist — prep research\""});
+  }
+  if(!/Roster id:\s*\S+/.test(lines.slice(0,6).join("\n"))){
+    findings.push({level:"fail",line:0,msg:"missing \"Roster id:\" line near the top"});
+  }
+  var sections=[];
+  for(i=0;i<lines.length;i++){var m=lines[i].match(/^##\s+(.+)/);if(m)sections.push({name:m[1].trim(),start:i});}
+  for(var s=0;s<sections.length;s++){sections[s].end=(s+1<sections.length)?sections[s+1].start:lines.length;}
+  var required=["bio facts","key works","image candidates","context","sources"],found={};
+  for(s=0;s<required.length;s++){
+    var r=required[s];found[r]=null;
+    for(var q=0;q<sections.length;q++){if(sections[q].name.toLowerCase().indexOf(r)===0){found[r]=sections[q];break;}}
+    if(!found[r])findings.push({level:"fail",line:0,msg:"missing required section: \"## "+r+"\""});
+  }
+  var bio=found["bio facts"];
+  if(bio){
+    for(i=bio.start+1;i<bio.end;i++){
+      var l=lines[i];
+      if(!/^-\s+/.test(l))continue;
+      stats.facts++;
+      var flagged=/SINGLE/i.test(l);if(flagged)stats.flagged++;
+      var sm=l.match(/Sources?:\s*(.*)$/i);
+      if(!sm){findings.push({level:"warn",line:i+1,msg:"fact bullet has no \"Sources:\" marker",quote:l.slice(0,90)});continue;}
+      var tail=stripParens(sm[1]);
+      var entries=tail.split(/[;·]/).map(function(x){return x.trim();}).filter(Boolean);
+      if(entries.length<2&&!flagged){
+        findings.push({level:"warn",line:i+1,msg:"single-source fact not flagged SINGLE (found "+entries.length+" source"+(entries.length===1?"":"s")+")",quote:l.slice(0,90)});
+      }
+    }
+    if(stats.facts===0)findings.push({level:"fail",line:bio.start+1,msg:"no fact bullets (\"- \") in Bio facts section"});
+  }
+  var img=found["image candidates"];
+  if(img){
+    for(i=img.start+1;i<img.end;i++){
+      var li=lines[i];
+      if(!/^\s*\d+[.)]\s+/.test(li))continue;
+      stats.candidates++;
+      if(!/\b(CC0|PD)\b/.test(li))findings.push({level:"warn",line:i+1,msg:"image candidate missing CC0/PD license tag",quote:li.slice(0,90)});
+      if(!/https?:\/\/\S+/.test(li))findings.push({level:"warn",line:i+1,msg:"image candidate missing URL",quote:li.slice(0,90)});
+    }
+    if(stats.candidates===0)findings.push({level:"warn",line:img.start+1,msg:"no numbered image candidates — draft will need text-only or new sourcing"});
+  }
+  var src=found["sources"];
+  if(src){
+    for(i=src.start+1;i<src.end;i++){if(/^\s*\d+[.)]\s+https?:\/\/\S+/.test(lines[i]))stats.sources++;}
+    if(stats.sources===0)findings.push({level:"warn",line:src.start+1,msg:"Sources section has no numbered http(s) URLs"});
+  }
+  var ctx=found["context"];
+  if(ctx){
+    var body=lines.slice(ctx.start+1,ctx.end).join(" ").trim();
+    if(body.length<40)findings.push({level:"warn",line:ctx.start+1,msg:"Context paragraph missing or too short"});
+  }
+  var fails=0,warns=0;
+  for(i=0;i<findings.length;i++){if(findings[i].level==="fail")fails++;else warns++;}
+  var verdict=fails?"HOLD — FIXES NEEDED":(warns?"HOLD — FLAGS":"OK FOR PRESS");
+  return {verdict:verdict,stats:stats,findings:findings};
+}
+
+function chip(k,v){var d=document.createElement("span");d.className="chip";var b=document.createElement("b");b.textContent=v;d.appendChild(b);d.appendChild(document.createTextNode(" "+k));return d;}
+
+function render(rep){
+  document.getElementById("report").hidden=false;
+  var stamp=document.getElementById("stamp");stamp.textContent="";
+  var sp=document.createElement("span");sp.className="stamp"+(rep.verdict==="OK FOR PRESS"?"":" flags");sp.textContent=rep.verdict;stamp.appendChild(sp);
+  var chips=document.getElementById("chips");chips.textContent="";
+  chips.appendChild(chip("facts",rep.stats.facts));
+  chips.appendChild(chip("flagged SINGLE",rep.stats.flagged));
+  chips.appendChild(chip("image candidates",rep.stats.candidates));
+  chips.appendChild(chip("sources",rep.stats.sources));
+  var f=document.getElementById("findings");f.textContent="";
+  if(!rep.findings.length){
+    var ok=document.createElement("div");ok.className="ok";ok.textContent="No findings. Prep file matches the fact-discipline spec as far as static checks can tell.";f.appendChild(ok);
+  }else{
+    var ul=document.createElement("ul");ul.className="findings";
+    for(var i=0;i<rep.findings.length;i++){
+      var fd=rep.findings[i];var li=document.createElement("li");
+      var ln=document.createElement("span");ln.className="ln";ln.textContent=(fd.line?("L"+fd.line):"—");li.appendChild(ln);
+      li.appendChild(document.createTextNode((fd.level==="fail"?"FAIL: ":"FLAG: ")+fd.msg));
+      if(fd.quote){var q=document.createElement("span");q.className="quote";q.textContent=fd.quote;li.appendChild(q);}
+      ul.appendChild(li);
+    }
+    f.appendChild(ul);
+  }
+  document.getElementById("summary").hidden=true;
+}
+
+function summarize(rep){
+  var out=["PREP LINTER — "+rep.verdict,
+    "facts: "+rep.stats.facts+" (flagged SINGLE: "+rep.stats.flagged+") | image candidates: "+rep.stats.candidates+" | sources: "+rep.stats.sources];
+  for(var i=0;i<rep.findings.length;i++){
+    var fd=rep.findings[i];
+    out.push((fd.level==="fail"?"FAIL":"FLAG")+(fd.line?" L"+fd.line:"")+" — "+fd.msg);
+  }
+  if(!rep.findings.length)out.push("no findings");
+  return out.join("\n");
+}
+
+var srcEl=document.getElementById("src");
+document.getElementById("lint").addEventListener("click",function(){render(lint(srcEl.value));});
+document.getElementById("sample").addEventListener("click",function(){srcEl.value=SAMPLE;render(lint(SAMPLE));});
+document.getElementById("clear").addEventListener("click",function(){srcEl.value="";document.getElementById("report").hidden=true;});
+document.getElementById("file").addEventListener("change",function(e){
+  var fl=e.target.files&&e.target.files[0];if(!fl)return;
+  var rd=new FileReader();rd.onload=function(){srcEl.value=String(rd.result||"");render(lint(srcEl.value));};rd.readAsText(fl);
+});
+document.getElementById("copy").addEventListener("click",function(){
+  var rep=lint(srcEl.value);var ta=document.getElementById("summary");ta.hidden=false;ta.value=summarize(rep);ta.focus();ta.select();
+});
+window.__LINT=lint;
+window.__DA_RENDER_OK=true;
+}catch(e){window.__DA_ERROR=String(e&&e.stack||e);window.__DA_RENDER_OK=false;}
+})();
+</script>
+</body>
+</html>
