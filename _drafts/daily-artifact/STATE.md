@@ -1,6 +1,6 @@
 # Daily Artifact — STATE (live)
 
-Last updated: 2026-12-24 ~07:05 ET (Cerebro)
+Last updated: 2026-12-24 (Cerebro, editor pass)
 
 - Status: ACTIVE. Day index 1 — 2026-12-23.
 - Concept: "The Missing Sketch" — three-line noir, committed
@@ -32,3 +32,9 @@ Last updated: 2026-12-24 ~07:05 ET (Cerebro)
   (`_drafts/daily-artifact/2026-12-24.md`). Builder BISHOP (even day_index),
   build due ~9:00-13:00 ET; editor pass 21:00 ET (Cerebro final-edits + pushes).
   Rotation deck slot 4. No-rainbow palette rule per EST.
+- Build DELIVERED — `_drafts/daily-artifact/2026-12-24-museum-of-ordinary-things.html`
+  (8.8KB). Cerebro-verified: seeds 1/2/3 clean, quote+Contents garnish differs
+  per seed, seed-1 repeat identical (deterministic), 0 console errors, 0
+  external requests. Editor fix: masthead dateline Tuesday→Thursday (Dec 24,
+  2026 is a Thursday). Final pushed to private repo pieces/2026-12-24-museum-
+  of-ordinary-things/. EST keep/kill pending.
