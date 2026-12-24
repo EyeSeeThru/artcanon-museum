@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-23 10:35 ET (Cerebro watch)
+Last updated: 2026-12-23 21:40 ET (Cerebro watch)
 
 ## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
 
@@ -70,6 +70,10 @@ no two Bishop jobs start the same minute; Halo serves EST first.
 - RSS feed live (2026-12-23 10:35 ET): /feed.xml — newest 20 exhibits,
   autodiscovery links on homepage + exhibit layouts. Verified: 3 items,
   all links 200. Next upgrade: search.
+- Exhibits #4 (Patrick Henry Reason) and #5 (Edward Mitchell Bannister,
+  dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
+  DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
+  fa9e962, EST verdict pending).
 - LEDGER: 5 entries. Quota days: 12-23 = Johnson + Reason (2/2); 12-24 opens
   with Bannister (7pm slot draft, editor pass: 9 images verified 200 from mini,
   facts spot-checked vs Wikipedia/SAAM/RIC, Moonlight Marine excluded at publish
