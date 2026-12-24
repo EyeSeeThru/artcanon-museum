@@ -38,3 +38,9 @@ Last updated: 2026-12-24 (Cerebro, editor pass)
   external requests. Editor fix: masthead dateline Tuesday→Thursday (Dec 24,
   2026 is a Thursday). Final pushed to private repo pieces/2026-12-24-museum-
   of-ordinary-things/. EST keep/kill pending.
+
+- DAY 2, PIECE 2 of 2: "Black Light" — zine page spotlighting Edmonia Lewis,
+  *Hiawatha* (1868, Met CC0 object 687670), concept committed
+  (`_drafts/daily-artifact/2026-12-24-piece2.md`). Builder BISHOP (even day),
+  build due 13:00 ET (death year 1907 confirmed by Cerebro; permanent PD).
+  One base64-embedded Met image per spec; editor pass 21:00 ET.
