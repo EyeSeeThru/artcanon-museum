@@ -74,10 +74,11 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
   fa9e962, EST verdict pending).
-- LEDGER: 5 entries. Quota days: 12-23 = Johnson + Reason (2/2); 12-24 opens
-  with Bannister (7pm slot draft, editor pass: 9 images verified 200 from mini,
-  facts spot-checked vs Wikipedia/SAAM/RIC, Moonlight Marine excluded at publish
-  due 429 rate-limiting). Overnight prep queue starts tonight.
+- LEDGER: 6 entries. Quota days: 12-23 = Johnson + Reason; 12-24 = Bannister +
+  Lewis (2/2). Lewis drafted 11:30am from the 12-23 overnight prep batch — first
+  prep-queue-to-exhibit run; editor pass: 6 images verified 200, facts checked
+  against Wikipedia/SAAM/NPS/MMFA/Crystal Bridges, date splits resolved in-text,
+  CC BY-SA exclusions documented. Tonight's 7pm slot → 12-25 exhibit #1 of 2.
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
