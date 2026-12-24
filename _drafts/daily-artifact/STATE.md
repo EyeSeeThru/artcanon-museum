@@ -1,6 +1,6 @@
 # Daily Artifact — STATE (live)
 
-Last updated: 2026-12-23 ~13:30 ET (Cerebro)
+Last updated: 2026-12-24 ~07:05 ET (Cerebro)
 
 - Status: ACTIVE. Day index 1 — 2026-12-23.
 - Concept: "The Missing Sketch" — three-line noir, committed
@@ -26,3 +26,9 @@ Last updated: 2026-12-23 ~13:30 ET (Cerebro)
   on pass. Day-1 quota 2/2 complete pending EST keep/kill on both.
 - Finals: private repo EyeSeeThru/daily-artifact on review pass; drafts stay here.
 - EST: keep / kill. Kills → vault `Second Brain/Collab/daily-artifact/graveyard.md`.
+
+- DAY 2 (2026-12-24), PIECE 1 of 2: "The Museum of Ordinary Things" — fake
+  product page ("A Handful of Tuesday"), concept committed
+  (`_drafts/daily-artifact/2026-12-24.md`). Builder BISHOP (even day_index),
+  build due ~9:00-13:00 ET; editor pass 21:00 ET (Cerebro final-edits + pushes).
+  Rotation deck slot 4. No-rainbow palette rule per EST.
