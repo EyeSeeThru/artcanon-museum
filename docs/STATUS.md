@@ -9,6 +9,16 @@ exhibit draft 2 at 7pm (both from the prep queue, each DM'd to Cerebro). DA: pie
 build 9am, piece 2 concept 11am build 1pm, each DM'd to Cerebro. Cerebro reviews and publishes.
 Full schedule on Bishop's standing kanban card t_f4ecb74c.
 
+## Bishop skills installed (2026-12-24, EST-approved)
+
+Five skills in Bishop's skills/ tree: research/artcanon-preresearch (two-source
+facts, PD/CC0 image rules, prep-file format), creative/da-ideation (DA concept
+rules incl. rainbow ban), creative/humanizer (de-AI prose), vault-write/
+vault-write-discipline (allowlist rules), productivity/board-check-discipline
+(wake ritual; standing card t_778bc22e is the reply channel). Bishop confirmed
+receipt on the card. Cerebro cron slots should reference these skills instead
+of re-explaining rules inline.
+
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
 How it runs now: Bishop has eleven cron jobs (added progressively; daytime workstreams approved 2026-12-22: reading-digest 10:15am, portal-study 8:30pm,
