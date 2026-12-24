@@ -6,3 +6,4 @@
 | 2 | 2026-12-22 | Robert S. Duncanson | 2026-12-22-robert-s-duncanson | hotlinked Wikimedia PD + Met CC0 + AIC open access |
 | 3 | 2026-12-23 | Joshua Johnson | 2026-12-23-joshua-johnson | 5 hotlinked Wikimedia PD/CC0 images; AIC work title corrected to AIC record (Commons filename outdated) |
 | 4 | 2026-12-23 | Patrick Henry Reason | 2026-12-23-patrick-henry-reason | 4 hotlinked images (3 Wikimedia PD + 1 Met CC0); 3 works text-only (no verifiable image); Met spelling 'Miflin' kept per record |
+| 5 | 2026-12-24 | Edward Mitchell Bannister | 2026-12-24-edward-mitchell-bannister | 9 hotlinked images (PD/CC0); portrait + 8 works; Moonlight Marine excluded (429 rate-limit at publish); Under the Oaks lost — Oak Trees noted as its 'resembles' work |
