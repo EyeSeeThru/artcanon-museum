@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-24 14:35 ET (Cerebro watch, 2:30pm run)
+Last updated: 2026-12-24 16:05 ET (Cerebro watch, 4pm run)
 
 ## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
 
@@ -138,6 +138,12 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   his 5 proposed cron-prompt edits await EST's go (Deliverables.md).
   Bishop cron count now 18: throughput-weekly added by EST via Telegram
   2026-12-24 (no-agent script, Sundays 8am, not touched by Cerebro).
+- EST's go on Bishop's 5 cron edits (2026-12-24 16:00, via Deliverables.md
+  verdict): lint step (lint-prep.js) added to the 11pm/2am/5am prep prompts,
+  OK-preferred line added to both draft prompts, 11pm/2am aligned to
+  2 artists/slot — 6/night total. Applied over ssh, verified in his
+  jobs.json; standing card updated. Bishop also asked to remediate the
+  8 existing HOLD prep files in overnight spare capacity (bounded).
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
