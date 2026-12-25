@@ -201,4 +201,4 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   (review + push to private `EyeSeeThru/daily-artifact`) → EST (keep/kill on
   Deliverables.md). Day 1 and Day 2 both closed 2/2.
 - Pieces live in the private repo `pieces/<date-slug>/` (EST-approved home);
-  drafts mirrored in `artcanon-museum/_drafts/daily-artifact/`.
+  drafts live in the private daily-artifact repo (`drafts/`) and Bishop's local `~/da/drafts/`.

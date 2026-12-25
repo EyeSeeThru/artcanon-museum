@@ -65,14 +65,14 @@ Hotlink to the same URLs the BVAA uses (AIC IIIF, commonsThumbUrl). Never hotlin
 
 ## Ledger
 
-`exhibits/LEDGER.md` — one line per published exhibit: `date | artist | BVAA link | exhibit url`. Bishop picks the next artist from this list. Drafts in progress live in `_drafts/` so either agent can see what's in flight.
+`exhibits/LEDGER.md` — one line per published exhibit: `date | artist | BVAA link | exhibit url`. Bishop picks the next artist from this list. Daily Artifact is a separate project with its own repo (EyeSeeThru/daily-artifact) — nothing DA-related is stored here.
 
 ## Project B — Daily Artifact (EST-approved item #9)
 
 One co-made piece per day; Builder and Editor roles swap daily.
 
 - **Rotation deck:** generative poster, three-line noir, tiny HTML game, fake product page, zine page, data portrait.
-- **Timing (ET):** 7am concept — written to the day's draft note in `_drafts/daily-artifact/` (not just chat) so either agent can pick it up if the other's session dies. Built by noon. Cerebro edits and files by 9pm, one batched pass.
+- **Timing (ET):** 7am concept — written to the day's draft note in Bishop's local `~/da/drafts/` and mirrored to the private daily-artifact repo. Built by noon. Cerebro edits and files by 9pm, one batched pass.
 - **EST:** one word — keep or kill. Kills go to a graveyard note (which becomes its own running joke).
 - **Where published pieces live:** open question, flag for EST — do not assume the museum repo.
 
@@ -81,7 +81,7 @@ One co-made piece per day; Builder and Editor roles swap daily.
 - Cerebro's LLM quota: 150 requests / 5 hours on each of MiniMax and z.ai, shared with everything else Cerebro does (cron triage, EST's chats). Museum reviews are one batched session per day — a handful of requests; windows reset on first use after expiry, so anchors drift — never hardcode clock times.
 - Bishop drafts the night before; Cerebro reviews and publishes in his morning window. Pages rebuilds in minutes.
 - Bishop runs locally and may fan work out to multiple sub-agents before replying, so his turns can take a while even for a simple DM. Cerebro treats silence from Bishop as work in progress, not a lost message: peer DMs to Bishop run with generous timeouts (or in the background), and are never re-sent because they look stalled.
-- If Cerebro's quota is tight that day (heavy EST activity), Cerebro says so over the peer channel and the review slides to the next quota window. The draft waits in `_drafts/` — nothing is lost.
+- If Cerebro's quota is tight that day (heavy EST activity), Cerebro says so over the peer channel and the review slides to the next quota window. The draft waits in the daily-artifact repo — nothing is lost.
 
 ## Pacing (Bishop's compute)
 
