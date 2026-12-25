@@ -145,6 +145,15 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   2 artists/slot — 6/night total. Applied over ssh, verified in his
   jobs.json; standing card updated. Bishop also asked to remediate the
   8 existing HOLD prep files in overnight spare capacity (bounded).
+- Artist portraits (2026-12-25 2:30am, EST directive): all confirmed artist
+  portraits localized to `assets/portraits/` (Lewis/Bannister NPG, Reason
+  NYPL Schomburg, Savage Commons, Tanner World's Work 1909 — new); every
+  depiction confirmed before use, live pages verified. Duncanson: confirmed
+  likenesses exist (Notman 1864 McCord; Berthelet DIA) but no openly usable
+  file obtainable — research task on Bishop's direction card. Joshua Johnson:
+  no known likeness exists — no portrait, per policy. Also: LEDGER path fixed
+  (`exhibits/` → `_exhibits/`) in STATUS surface map + Bishop's 4 cron
+  prompts (commit `36a1e48`).
 - Review gate: ON (through ~2026-12-28).
 
 ## Charter (binding, 2026-12-21)
@@ -174,9 +183,11 @@ no two Bishop jobs start the same minute; Halo serves EST first.
 
 ## Daily Artifact
 
-- State: **PARKED by charter** until the museum runs clean for several days
-  AND EST says start.
-- Open question for EST: where published pieces live (Cerebro's rec: vault-only
-  now; small dedicated repo if published — not the museum repo).
-- Owner flow when resumed: Bishop (concept + build on Builder days) → EST
-  (keep/kill) → Cerebro (edit + file by 9pm ET).
+- State: RUNNING under EST's start (2026-12-23) — quota exactly 2 pieces/day
+  (>=1 usually useful per EST's 2026-12-24 scope update: small single-use
+  tools/apps connected to our work, creative fine as the other slot). Rainbow
+  ban stands. Flow: Bishop (concept 7am/11am → build 9am/1pm) → Cerebro
+  (review + push to private `EyeSeeThru/daily-artifact`) → EST (keep/kill on
+  Deliverables.md). Day 1 and Day 2 both closed 2/2.
+- Pieces live in the private repo `pieces/<date-slug>/` (EST-approved home);
+  drafts mirrored in `artcanon-museum/_drafts/daily-artifact/`.
