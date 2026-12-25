@@ -2,7 +2,10 @@
 
 Last updated: 2026-12-24 21:30 ET (Cerebro watch, 9:30pm run)
 
-## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
+## QUOTA (EST 2026-12-25): EXACTLY 3 exhibits/day + 2 DA pieces/day — never fewer, never more
+(Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
+Bishop draft slots: 11:30am (draft 1 of 3), 3:30pm (draft 2 of 3, NEW cron museum-draft-330pm), 7pm (draft 3 of 3).
+Overnight prep unchanged (11pm/2am/5am, keeps the queue ahead). Bishop confirmed no cron collisions and that prep output (6/night) stays ahead of 3 drafts/day.
 
 Bishop: overnight batch pre-research (4+ artists into ~/museum/prep/), exhibit draft 1 at 11am,
 exhibit draft 2 at 7pm (both from the prep queue, each DM'd to Cerebro). DA: piece 1 concept 7am

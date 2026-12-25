@@ -6,7 +6,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="alternate" type="application/rss+xml" title="ArtCanon Museum — Daily Exhibits" href="/artcanon-museum/feed.xml">
-<title>{{ site.title }} — a daily exhibit</title>
+<title>{{ site.title }} — Black visual artists, past and present</title>
 <style>
   :root { color-scheme: dark; }
   body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
@@ -23,8 +23,8 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>{{ site.title }} <span class="accent">/</span> <span class="muted">a daily exhibit</span></h1>
-  <p class="muted">One Black artist, every day. Drawn from the {{ site.description }} and the open web. <a href="{{ site.baseurl }}/artists/">Artist index</a> · {{ site.exhibits.size }} exhibited so far.</p>
+  <h1>{{ site.title }} <span class="accent">/</span> <span class="muted">Black visual artists, past and present</span></h1>
+  <p class="muted">Exhibits on Black visual artists — who they were, what they made, and why they matter — drawn from the {{ site.description }} and the open web. New exhibits added regularly. <a href="{{ site.baseurl }}/artists/">Artist index</a></p>
   <ul>
   {% assign exhibits = site.exhibits | sort: "date" | reverse %}
   {% for e in exhibits %}
