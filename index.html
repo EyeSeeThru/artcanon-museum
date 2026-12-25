@@ -24,7 +24,7 @@
 <body>
 <div class="wrap">
   <h1>{{ site.title }} <span class="accent">/</span> <span class="muted">Black visual artists, past and present</span></h1>
-  <p class="muted">Exhibits on Black visual artists — who they were, what they made, and why they matter — drawn from the {{ site.description }} and the open web. New exhibits added regularly. <a href="{{ site.baseurl }}/artists/">Artist index</a></p>
+  <p class="muted">Exhibits on Black visual artists — who they were, what they made, and why they matter — drawn from the {{ site.description }} and the open web. New exhibits added regularly. <a href="{{ site.baseurl }}/artists/">Artist index</a> · <a href="{{ site.baseurl }}/search/">Search</a></p>
   <ul>
   {% assign exhibits = site.exhibits | sort: "date" | reverse %}
   {% for e in exhibits %}

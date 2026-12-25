@@ -1,0 +1,97 @@
+---
+permalink: /search/
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} — search</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-weight:600; letter-spacing:-0.02em; margin-bottom:4px; }
+  .accent { color:#e5484d; }
+  .muted { color:#8a8a8a; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  input[type="search"] {
+    width:100%; box-sizing:border-box; margin:20px 0 8px; padding:12px 14px;
+    background:#141414; color:#eaeaea; border:1px solid #2a2a2a; border-radius:8px;
+    font:inherit; outline:none;
+  }
+  input[type="search"]:focus { border-color:#e5484d; }
+  ul { list-style:none; padding:0; }
+  li { padding:14px 0; border-bottom:1px solid #1e1e1e; }
+  .date { color:#8a8a8a; font-size:14px; }
+  .snippet { color:#8a8a8a; font-size:14px; margin-top:2px; }
+  mark { background:#3a1416; color:#e5484d; padding:0 2px; border-radius:3px; }
+  .back { margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Search</h1>
+  <p class="muted">Across every exhibit — titles, artists, and full text.</p>
+  <input type="search" id="q" placeholder="Search exhibits…" autocomplete="off" autofocus>
+  <p class="muted" id="count"></p>
+  <ul id="results"></ul>
+  <p class="back"><a href="{{ site.baseurl }}/">← All exhibits</a> · <a href="{{ site.baseurl }}/artists/">Artist index</a></p>
+</div>
+<script>
+(function () {
+  var base = '{{ site.baseurl }}';
+  var items = [];
+  var ul = document.getElementById('results');
+  var count = document.getElementById('count');
+  var q = document.getElementById('q');
+
+  fetch(base + '/search.json')
+    .then(function (r) { return r.json(); })
+    .then(function (data) { items = data; run(); })
+    .catch(function () { count.textContent = 'Search index failed to load.'; });
+
+  function esc(s) {
+    return s.replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function mark(text, term) {
+    var t = esc(text);
+    if (!term) return t;
+    var re = new RegExp('(' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+    return t.replace(re, '<mark>$1</mark>');
+  }
+  function run() {
+    var term = q.value.trim();
+    var hits = items;
+    if (term) {
+      var words = term.toLowerCase().split(/\s+/).filter(Boolean);
+      hits = items.filter(function (e) {
+        var hay = (e.title + ' ' + e.artist + ' ' + e.text).toLowerCase();
+        return words.every(function (w) { return hay.indexOf(w) !== -1; });
+      });
+    }
+    count.textContent = hits.length === items.length
+      ? hits.length + ' exhibits'
+      : hits.length + ' of ' + items.length + ' exhibits';
+    ul.innerHTML = hits.length ? hits.map(function (e) {
+      var snip = e.text;
+      var idx = term ? snip.toLowerCase().indexOf(term.toLowerCase().split(/\s+/)[0]) : -1;
+      if (idx > 120) snip = '…' + snip.slice(idx - 80, idx + 160);
+      else snip = snip.slice(0, 220);
+      // Safe: every interpolated value passes through esc()/mark(), which
+      // HTML-escape before insertion — nothing untrusted reaches innerHTML.
+      return '<li><a href="' + e.url + '">' + mark(e.title, term) + '</a><br>' +
+        '<span class="date">' + esc(e.date) + ' · ' + mark(e.artist, term) + '</span>' +
+        '<div class="snippet">' + mark(snip, term) + '…</div></li>';
+    }).join('') : '';
+  }
+  var t;
+  q.addEventListener('input', function () { clearTimeout(t); t = setTimeout(run, 120); });
+})();
+</script>
+</body>
+</html>
