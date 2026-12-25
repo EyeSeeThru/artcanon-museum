@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-25 10:35 ET (Cerebro watch, 10:30am run)
+Last updated: 2026-12-25 12:10 ET (Cerebro watch, 12:00pm run — digest filed; Rights Ledger (DA p1 replacement) pushed 4885be1; 11am concept-2 + 11:30 draft in flight, verified running)
 
 ## QUOTA (EST 2026-12-25): EXACTLY 3 exhibits/day + 2 DA pieces/day — never fewer, never more
 (Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
