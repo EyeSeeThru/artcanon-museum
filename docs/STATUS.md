@@ -34,7 +34,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 | 5 | Feedback sweep cron | mini job `28b777732ac8` (0 */2 * * *) | Cerebro | `hermes cron edit 28b777732ac8` |
 | 6 | Bishop skills (5) | VPS `~/.hermes/skills/` | Cerebro writes, Bishop loads | ssh + sudo -u bishop |
 | 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md tracker, Deliverables.md inbox, Digests/) | Cerebro maintains; Deliverables verdicts are EST's | local |
-| 8 | Repo canonical docs | `docs/STATUS.md` (live state), `docs/SURFACES.md` (this file), `exhibits/LEDGER.md` | Cerebro commits/pushes | git |
+| 8 | Repo canonical docs | `docs/STATUS.md` (live state), `docs/SURFACES.md` (this file), `_exhibits/LEDGER.md` | Cerebro commits/pushes | git |
 | 9 | Museum site + private DA repo | github Pages / `EyeSeeThru/daily-artifact` | Cerebro only (Bishop: no GitHub) | git |
 
 ## Change-propagation table (do ALL rows in one session)

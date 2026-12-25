@@ -9,8 +9,8 @@ life: "c. 1844–1907"
 Edmonia Lewis (c. July 4, 1844 – September 17, 1907), known in childhood by the Ojibwe name "Wildfire," was the first African-American and Native-American sculptor to achieve international prominence. Born near Greenbush, New York, to an African-American father and a Mississauga Ojibwe mother, she trained at Oberlin, worked in Boston's abolitionist circle, and from 1865 or 1866 made her career in Rome. Her *Forever Free* (1867) and *The Death of Cleopatra* (1876–77) are landmarks of African-American art; she died in London and is buried at Kensal Green.
 
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Edmonia_Lewis_by_Henry_Rocher.jpg" alt="Photograph of Edmonia Lewis by Henry Rocher, c. 1870">
-  <figcaption>Edmonia Lewis, photograph by Henry Rocher, c. 1870. Public domain (Wikimedia Commons).</figcaption>
+  <img src="{{ '/assets/portraits/edmonia-lewis.jpg' | relative_url }}" alt="Photograph of Edmonia Lewis by Henry Rocher, c. 1870">
+  <figcaption>Edmonia Lewis, photograph by Henry Rocher, c. 1870. National Portrait Gallery, Smithsonian Institution (public domain; Wikimedia Commons).</figcaption>
 </figure>
 
 ## Life

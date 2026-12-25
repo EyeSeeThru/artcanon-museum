@@ -9,7 +9,7 @@ life: "1892–1962"
 Augusta Savage (February 29, 1892 – 1962) was the sculptor and teacher who carried the Harlem Renaissance from its portraits into its institutions. Born Augusta Christine Fells in Green Cove Springs, Florida — the seventh of fourteen children of a poor Methodist minister who called her clay figures "graven images" — she reached New York in 1921 with $4.60, finished Cooper Union's four-year course in three, and built a reputation on busts of Du Bois, Garvey, and other Black leaders rendered with a humanity white patrons' caricatures denied. Her 1939 World's Fair sculpture *Lift Every Voice and Sing* — the sixteen-foot "Harp" — was among the fair's most photographed works and was destroyed after it closed. Her studio and the Harlem Community Art Center taught a generation: Jacob Lawrence, Norman Lewis, Gwendolyn Knight, and others. In her own words, preserved by *Metropolitan Magazine* in 1935: "I have created nothing really beautiful, really lasting, but if I can inspire one of these youngsters to develop the talent I know they possess, then my monument will be in their work."
 
 <figure>
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Augusta_Savage%2C_H-HNE-20-87.jpg?width=1200" alt="Portrait of Augusta Savage">
+  <img src="{{ '/assets/portraits/augusta-savage.jpg' | relative_url }}" alt="Portrait of Augusta Savage">
   <figcaption>Augusta Savage, portrait, c. 1930s. Public domain (Wikimedia Commons).</figcaption>
 </figure>
 

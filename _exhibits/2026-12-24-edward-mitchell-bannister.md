@@ -9,8 +9,8 @@ life: "1828–1901"
 Edward Mitchell Bannister (November 2, 1828 – January 9, 1901) was a Canadian-born Black American landscape painter who, in the span of a few years, went from barbering in Boston to winning first prize at the 1876 Philadelphia Centennial Exhibition — the first national award received by an African-American artist. Working in the manner of the French Barbizon school from his studio in Providence, Rhode Island, he became a founding figure of that city's art institutions (the Providence Art Club and the Rhode Island School of Design), and his career traces the arc of Black artistic respectability in the Reconstruction era: recognition won, then nearly lost to racism, then a late-life decline and a twentieth-century recovery.
 
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/85/Edward_Mitchell_Bannister_by_Gustine_L._Hurd.jpg" alt="Photograph of Edward Mitchell Bannister by Gustine L. Hurd">
-  <figcaption>Edward Mitchell Bannister, photograph by Gustine L. Hurd. CC0 (Wikimedia Commons).</figcaption>
+  <img src="{{ '/assets/portraits/edward-mitchell-bannister.jpg' | relative_url }}" alt="Photograph of Edward Mitchell Bannister by Gustine L. Hurd">
+  <figcaption>Edward Mitchell Bannister, photograph by Gustine L. Hurd. National Portrait Gallery, Smithsonian Institution (CC0; Wikimedia Commons).</figcaption>
 </figure>
 
 ## Life

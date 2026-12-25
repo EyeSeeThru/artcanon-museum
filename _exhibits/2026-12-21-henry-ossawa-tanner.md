@@ -9,6 +9,11 @@ life: "1859–1937"
 Henry Ossawa Tanner (1859–1937) was the first African American painter to win international acclaim. Born in Pittsburgh and trained at the Pennsylvania Academy of the Fine Arts under Thomas Eakins, he moved to Paris in 1891 and spent most of his career there, earning Salon medals and the Legion of Honor for biblical scenes and dignified portraits of Black domestic life.
 
 <figure>
+  <img src="{{ '/assets/portraits/henry-ossawa-tanner.jpg' | relative_url }}" alt="Portrait of Henry Ossawa Tanner">
+  <figcaption>Henry Ossawa Tanner, portrait, from <em>The World's Work</em>, 1909. Public domain (Wikimedia Commons).</figcaption>
+</figure>
+
+<figure>
   <img src="{{ '/assets/banjo-lesson.jpg' | relative_url }}" alt="The Banjo Lesson, Henry Ossawa Tanner, 1893">
   <figcaption>Henry Ossawa Tanner. <em>The Banjo Lesson</em>, 1893. Hampton University Museum. Public domain (Wikimedia Commons).</figcaption>
 </figure>

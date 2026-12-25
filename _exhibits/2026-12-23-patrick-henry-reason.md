@@ -9,8 +9,8 @@ life: "1816–1898"
 Patrick Henry Reason (born Patrice Rison, March 17, 1816 – August 12, 1898) was one of the earliest African-American engravers and lithographers in the United States, active in New York from the 1830s until he moved to Cleveland in 1869. Trained as an engraver and self-published across anti-slavery books, journals, and sheet music, his prints carried the abolitionist cause into print — and his career, cut short in its New York phase by firms that refused to work with a Black artist, is a founding case of Black professional artistry in America.
 
 <figure>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/Patrick_Reason_%28crop%29.jpg" alt="Studio portrait of Patrick H. Reason, c. 1890s, Pifer and Becker, Cleveland">
-  <figcaption>Patrick H. Reason, c. 1890s — studio portrait by Pifer &amp; Becker, Cleveland. This is a photograph <em>of</em> the artist, not a work by him (his only known photographic portrait). Public domain (Wikimedia Commons).</figcaption>
+  <img src="{{ '/assets/portraits/patrick-henry-reason.jpg' | relative_url }}" alt="Studio portrait of Patrick H. Reason, c. 1890s, Pifer and Becker, Cleveland">
+  <figcaption>Patrick H. Reason, c. 1890s — studio portrait by Pifer &amp; Becker, Cleveland. This is a photograph <em>of</em> the artist, not a work by him (his only known photographic portrait). NYPL Schomburg Center cabinet-card collection (public domain; Wikimedia Commons).</figcaption>
 </figure>
 
 ## Life
