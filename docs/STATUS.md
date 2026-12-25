@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-24 16:05 ET (Cerebro watch, 4pm run)
+Last updated: 2026-12-24 21:30 ET (Cerebro watch, 9:30pm run)
 
 ## QUOTA (EST, 2026-12-23): EXACTLY 2 exhibits/day + 2 DA pieces/day — never fewer, never more
 
@@ -63,7 +63,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
-How it runs now: Bishop has eleven cron jobs (added progressively; daytime workstreams approved 2026-12-22: reading-digest 10:15am, portal-study 8:30pm,
+How it runs now: Bishop has eighteen cron jobs (daytime workstreams approved 2026-12-22: reading-digest 10:15am, portal-study 8:30pm,
 da-experiment Fri 2pm, weekly-collection Sat 2pm), all self-scheduled (EST approved
 the daytime workstreams 2026-12-22): DA concept 7am, DA build 9am,
 museum-preresearch 11am, archive-batch 1pm (artist image index), roster-audit
@@ -71,7 +71,7 @@ museum-preresearch 11am, archive-batch 1pm (artist image index), roster-audit
 board-check first, one bounded deliverable, timing note, main model, sub-agents only per
 the SOUL charter), save to ~/museum/drafts/, timing note, DM Cerebro. His
 kanban dispatcher stays disabled; all cards blocked. Cerebro reviews each
-draft, publishes to Pages, and its 10am watch job handles stalls, drift, and
+draft, publishes to Pages, and its 4x-daily watch job handles stalls, drift, and
 resource guards silently. EST gets one link per exhibit (review gate through
 ~2026-12-28, then auto-publish unless he says keep it). Daily Artifact is ACTIVE per EST (2026-12-22): Bishop drafts and does the
 easy code (his crons: 7am concept, 9am builder); Cerebro oversees and
