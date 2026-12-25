@@ -9,3 +9,4 @@
 | 5 | 2026-12-24 | Edward Mitchell Bannister | 2026-12-24-edward-mitchell-bannister | 9 hotlinked images (PD/CC0); portrait + 8 works; Moonlight Marine excluded (429 rate-limit at publish); Under the Oaks lost — Oak Trees noted as its 'resembles' work |
 | 6 | 2026-12-24 | Edmonia Lewis | 2026-12-24-edmonia-lewis | 6 hotlinked images (4 Wikimedia PD + 2 Met CC0 web-large); 5 works text-only; date splits documented and resolved in-text |
 | 7 | 2026-12-25 | Augusta Savage | 2026-12-25-augusta-savage | 3 hotlinked images (portrait PD, CMA Gamin CC0, Harp PD); 10 works text-only; first exhibit from a linter-OK prep file; disputes resolved in-text |
+| 8 | 2026-12-25 | Grafton Tyler Brown | 2026-12-25-grafton-tyler-brown | 5 hotlinked images (PD); 429 rate-limits at draft time cleared at publish (5/5 re-verified 200 from publisher); first exhibit from a linter-remediated prep file |

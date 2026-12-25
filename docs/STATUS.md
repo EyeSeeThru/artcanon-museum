@@ -137,12 +137,12 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
   fa9e962, EST verdict pending).
-- LEDGER: 7 entries. Quota days: 12-23 = Johnson + Reason; 12-24 = Bannister +
-  Lewis; 12-25 opens with Savage (7pm slot, the pipeline's first exhibit built
-  from a linter-OK prep file — Prep Linter paying off immediately). Editor
-  pass: 3 images verified 200, roster position corrected 11→12 per live JSON,
-  facts spot-checked against SAAM/Florida DOS/NAWA, single-sourced details
-  excluded and documented. Linter HOLD remediation (8 files) still awaits EST go.
+- LEDGER: 8 entries. Quota: 12-25 = Savage + Brown (2 of today's 3 slots filled).
+  Brown drafted 11:30am from the linter-remediated prep file — remediation loop
+  (linter flags → reformat → OK FOR PRESS → exhibit) now proven end to end.
+  Editor pass: 5 images verified 200 from publisher (draft-time 429s were
+  Wikimedia rate limiting), roster #6 confirmed, disputes kept in-text per
+  house style; MFAH's 1855 SF-move variant noted in Sources.
 - DA day 2 (2026-12-24) closed 2/2: piece 1 Museum of Ordinary Things
   (77ad59b), piece 2 Prep Linter (68acf34) — first useful-slot piece under
   EST's 12-24 scope rule; both pushed to the private repo, EST keep/kill
