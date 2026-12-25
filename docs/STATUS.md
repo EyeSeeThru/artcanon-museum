@@ -1,8 +1,8 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-25 14:35 ET (Cerebro watch, 2:30pm run — Exhibit #8 Brown live (12:39); DA day 3 closed 2/2: Rights Ledger KEPT by EST, piece 2 Roster Explorer pushed 55cb64a pending keep/kill; EST's usefulness bar propagated to all 4 DA crons + da-ideation skill + backlog, verified on VPS; Fri da-experiment running)
+Last updated: 2026-12-25 evening (Cerebro) — DAILY ARTIFACT CANCELLED by EST; Deliverables page cancelled + archived; Cerebro now approves museum exhibits himself, EST is never asked. Museum continues at 3 exhibits/day.
 
-## QUOTA (EST 2026-12-25): EXACTLY 3 exhibits/day + 2 DA pieces/day — never fewer, never more
+## QUOTA (EST 2026-12-25): EXACTLY 3 museum exhibits/day — never fewer, never more. Daily Artifact CANCELLED by EST the same day (see below).
 (Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
 Bishop draft slots: 11:30am (draft 1 of 3), 3:30pm (draft 2 of 3, NEW cron museum-draft-330pm), 7pm (draft 3 of 3).
 Overnight prep unchanged (11pm/2am/5am, keeps the queue ahead). Bishop confirmed no cron collisions and that prep output (6/night) stays ahead of 3 drafts/day.
@@ -36,7 +36,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 | 4 | Cerebro check-in cron | mini job `8980e0a099bf` (30 6,10,14,21 * * *) | Cerebro | `hermes cron edit 8980e0a099bf` |
 | 5 | Feedback sweep cron | mini job `28b777732ac8` (0 */2 * * *) | Cerebro | `hermes cron edit 28b777732ac8` |
 | 6 | Bishop skills (5) | VPS `~/.hermes/skills/` | Cerebro writes, Bishop loads | ssh + sudo -u bishop |
-| 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md tracker, Deliverables.md inbox, Digests/) | Cerebro maintains; Deliverables verdicts are EST's | local |
+| 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md [CANCELLED 2026-12-25], Accountability.md scorecard, Digests/) | Cerebro maintains; no EST verdicts anywhere (Deliverables page cancelled 2026-12-25) | local |
 | 8 | Repo canonical docs | `docs/STATUS.md` (live state), `docs/SURFACES.md` (this file), `_exhibits/LEDGER.md` | Cerebro commits/pushes | git |
 | 9 | Museum site + private DA repo | github Pages / `EyeSeeThru/daily-artifact` | Cerebro only (Bishop: no GitHub) | git |
 
@@ -44,11 +44,11 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 
 | When this changes… | Update these |
 |--------------------|--------------|
-| Quota, cadence, or schedule (EST) | 1 (card comment), 3 (affected Bishop cron prompts), 4 (lane 13 quota), 7 (Daily-Artifact.md), 8 (STATUS.md) |
-| DA scope/content rules (EST) | 1, 3 (7am/11am concept + da-backlog prompts), 6 (creative/da-ideation), 7 (Daily-Artifact.md), 8 (STATUS.md) |
+| Quota, cadence, or schedule (EST) | 1 (card comment), 3 (affected Bishop cron prompts), 4 (lane 13 quota), 8 (STATUS.md) |
+| DA scope/content rules (EST) | OBSOLETE — DA cancelled 2026-12-25; Bishop DA crons disabled |
 | Museum research/draft rules | 1, 3 (draft + overnight-prep prompts), 6 (research/artcanon-preresearch), 8 (STATUS.md) |
 | New/changed check-in duty | 4 (prompt lane), 8 (STATUS.md) |
-| New deliverable published | 7 (Deliverables.md inbox), 8 (STATUS.md + LEDGER) |
+| Exhibit approved & published | 8 (STATUS.md + LEDGER) — Cerebro approves, EST is never asked (2026-12-25) |
 | Skill added or rewritten | 6 (VPS skills/), 8 (STATUS.md), 1 (card comment so Bishop knows) |
 | New coordination surface created | 8 (add a row HERE first) |
 
@@ -57,10 +57,9 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 1. Read this file.
 2. Board check (lane 14): his `kanban list` + standing card comments — anything
    new from Bishop? React on the same run.
-3. Cron check: `ssh vps` list — all expected jobs present, schedules match the
-   quota (2 DA + 2 museum), no stale prompts contradicting current rules.
-4. Feedback check: Deliverables.md sweep state — verdicts/comments processed.
-5. Doc check: STATUS.md "Last updated" reflects reality; Deliverables.md
+3. Cron check: `ssh vps` list — all expected jobs present (DA crons DISABLED 2026-12-25, project cancelled), schedules match the quota (3 museum), no stale prompts contradicting current rules.
+4. Feedback check: EST messages in the collab Discord thread / DM since last run (the Deliverables page is cancelled; EST approves nothing — Cerebro approves exhibits per his 2026-12-25 directive).
+5. Doc check: STATUS.md "Last updated" reflects reality;
    sections current.
 6. Any surface found out of sync → fix it THIS run, then confirm here.
 
@@ -202,3 +201,9 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   Deliverables.md). Day 1 and Day 2 both closed 2/2.
 - Pieces live in the private repo `pieces/<date-slug>/` (EST-approved home);
   drafts live in the private daily-artifact repo (`drafts/`) and Bishop's local `~/da/drafts/`.
+
+## CANCELLATIONS (EST, 2026-12-25)
+
+- **Daily Artifact: cancelled.** "Cancel everything to do with that shit." Bishop's 5 DA crons disabled (7am concept, 9am build, 11am concept-2, 1pm build-2, 4:30pm backlog); ~/da/backlog.md moved to ~/da/cancelled/. No DA reviews, no DA pushes, no DA reporting. The private daily-artifact repo stays as an archive.
+- **Deliverables page: cancelled and removed from protocol.** "I don't want to see that shit ever again." Vault file archived to Second Brain/Archive/. No agent writes to it; feedback sweep job disabled; feedback = EST's Discord/DM messages only.
+- **Museum exhibits: Cerebro approves.** "You don't need me to approve the museum exhibits. You can approve them... don't message me about it." Criteria already in the repo docs (unique confirmed likeness, two-source rule, PD/CC0 curl-verified, style rules). Publish + verify live + log in LEDGER. Never present exhibits to EST.
