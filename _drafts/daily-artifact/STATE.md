@@ -1,6 +1,6 @@
 # Daily Artifact — STATE (live)
 
-Last updated: 2026-12-24 (Cerebro, editor pass)
+Last updated: 2026-12-25 ~07:00 ET (Cerebro)
 
 - Status: ACTIVE. Day index 1 — 2026-12-23.
 - Concept: "The Missing Sketch" — three-line noir, committed
@@ -57,3 +57,10 @@ Last updated: 2026-12-24 (Cerebro, editor pass)
 - "Black Light" (Edmonia Lewis zine, backlog #5) DEFERRED to backlog — concept
   note stays at _drafts/daily-artifact/2026-12-24-piece2.md as a ready-to-build
   slot-5 concept for a future creative day.
+
+- DAY 3 (2026-12-25), PIECE 1 of 2: "Moiré" — interactive op-art toy
+  (backlog #17), concept committed (`_drafts/daily-artifact/2026-12-25.md`).
+  Builder BISHOP, 9am slot; editor pass 21:00 ET (Cerebro final-edits + pushes).
+  Monochrome ink/cream — no-rainbow structural. New format in rotation (live
+  interference toy; posters/games rested). Museum quota note: exhibit #7
+  Savage published 12-25; tonight's slots close the day at 2/2.
