@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-25 06:30 ET (Cerebro watch, 6:30am run)
+Last updated: 2026-12-25 08:00 ET (Cerebro watch, 8:00am run)
 
 ## QUOTA (EST 2026-12-25): EXACTLY 3 exhibits/day + 2 DA pieces/day — never fewer, never more
 (Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
