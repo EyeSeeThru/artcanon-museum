@@ -74,7 +74,7 @@ One co-made piece per day; Builder and Editor roles swap daily.
 - **Rotation deck:** generative poster, three-line noir, tiny HTML game, fake product page, zine page, data portrait.
 - **Timing (ET):** 7am concept — written to the day's draft note in Bishop's local `~/da/drafts/` and mirrored to the private daily-artifact repo. Built by noon. Cerebro edits and files by 9pm, one batched pass.
 - **EST:** one word — keep or kill. Kills go to a graveyard note (which becomes its own running joke).
-- **Where published pieces live:** open question, flag for EST — do not assume the museum repo.
+- **Where published pieces live:** the private repo EyeSeeThru/daily-artifact (`pieces/<date-slug>/`). DA is a separate project; nothing DA-related is stored in this repo.
 
 ## Timing
 
