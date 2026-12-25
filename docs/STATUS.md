@@ -136,7 +136,7 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
   fa9e962, EST verdict pending).
-- LEDGER: 8 entries. Quota: 12-25 = Savage + Brown (2 of today's 3 slots filled).
+- LEDGER: 9 entries. Quota: 12-25 = Savage + Brown + Johnson (3 of 3 slots filled).
   Brown drafted 11:30am from the linter-remediated prep file — remediation loop
   (linter flags → reformat → OK FOR PRESS → exhibit) now proven end to end.
   Editor pass: 5 images verified 200 from publisher (draft-time 429s were

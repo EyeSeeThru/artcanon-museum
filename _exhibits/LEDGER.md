@@ -10,3 +10,4 @@
 | 6 | 2026-12-24 | Edmonia Lewis | 2026-12-24-edmonia-lewis | 6 hotlinked images (4 Wikimedia PD + 2 Met CC0 web-large); 5 works text-only; date splits documented and resolved in-text |
 | 7 | 2026-12-25 | Augusta Savage | 2026-12-25-augusta-savage | 3 hotlinked images (portrait PD, CMA Gamin CC0, Harp PD); 10 works text-only; first exhibit from a linter-OK prep file; disputes resolved in-text |
 | 8 | 2026-12-25 | Grafton Tyler Brown | 2026-12-25-grafton-tyler-brown | 5 hotlinked images (PD); 429 rate-limits at draft time cleared at publish (5/5 re-verified 200 from publisher); first exhibit from a linter-remediated prep file |
+| 9 | 2026-12-25 | Sargent Johnson | 2026-12-25-sargent-johnson | 5 hotlinked images (Kanaga portrait, Brooklyn Museum; 3 NARA PD; Met CC0 Lenox Avenue 375000); editor fix: Context closing sentence dated the Huntington acquisition wrongly ("a decade after his death") -> corrected to 2011/2024 |
