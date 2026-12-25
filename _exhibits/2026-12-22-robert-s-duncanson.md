@@ -7,6 +7,11 @@ life: "c. 1821–1872"
 ---
 Robert Seldon Duncanson (c. 1821–1872) was a nineteenth-century American landscape painter and the first African-American artist to gain international recognition during his lifetime. Self-taught, the son of free Black house painters on the frontier, he built a career in romantic landscapes in the manner of the Hudson River School, backed by abolitionist patrons in America and Britain. His fame faded after his death and was restored by twentieth-century scholarship.
 
+<figure>
+  <img src="{{ '/assets/portraits/robert-s-duncanson.jpg' | relative_url }}" alt="Portrait of Robert S. Duncanson">
+  <figcaption>Robert S. Duncanson, photograph by William Notman, Montreal, 1864 (McCord Museum acc. I-11978.1). Public-domain photograph (faithful reproduction), scan hosted by the Dictionary of Canadian Biography.</figcaption>
+</figure>
+
 ## Life
 
 Born c. 1821 in Fayette, New York, into a family of free African-Americans; his father John Dean Duncanson worked as a house painter and carpenter, and the family descended from enslaved people brought from Virginia who were later freed. In 1828 the family moved to Monroe, Michigan. Duncanson trained as a house painter and carpenter, ran a painting business with John Gamblin from 1838, and in 1840 moved to Mount Healthy, Ohio, near Cincinnati. He taught himself to paint by copying prints and engravings and sketching from nature, working as an itinerant portrait painter among Cincinnati, Monroe, and Detroit through the 1840s. He became a friend and protégé of William Louis Sonntag, Cincinnati's leading Hudson River School landscape painter, and in the 1850s kept a studio next to his. An 1848 commission from anti-slavery activist Charles Avery — *Cliff Mine, Lake Superior* — launched his landscape career, and patron Nicholas Longworth followed with more mural work, including eight panels for the Belmont Mansion in 1851 (rediscovered in 1933; now at the Taft Museum of Art). In 1854–55 he collaborated with photographer James Presley Ball on the anti-slavery panorama *Mammoth Pictorial Tour*. The Civil War years made Cincinnati uncomfortable for him; in 1863 he moved his family to Montreal, where he spent about two years, and after 1865 he worked and exhibited in Britain, Scotland, and Italy. He collapsed during an exhibition installation in Detroit in October 1872 and died there on December 21, 1872.
@@ -53,4 +58,5 @@ Artist page in the BVAA: https://artist-portal-rust.vercel.app/artist-index
 - https://www.artic.edu/artworks/270236 — *River Scene*, 1867–71, Art Institute of Chicago open access
 - https://commons.wikimedia.org/wiki/File:Landscape_with_Rainbow_SAAM-1983.95.160_1.tiff — rainbow image, public domain
 - https://commons.wikimedia.org/wiki/File:RobertDuncanson-On_St_Annes_East_Canada_1863.jpg — St. Annes image, public domain
+- https://www.biographi.ca/bioimages/original.4191.jpg — portrait of the artist: Notman photograph, Montreal, 1864, McCord Museum acc. I-11978.1, hosted by the Dictionary of Canadian Biography; depiction confirmed via the McCord accession number and DCB entry
 - BVAA roster data: EyeSeeThru/artist-portal `src/data/artists.json` + `src/sources.json` (id `robert-duncanson`)

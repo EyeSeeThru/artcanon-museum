@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-24 21:30 ET (Cerebro watch, 9:30pm run)
+Last updated: 2026-12-25 06:30 ET (Cerebro watch, 6:30am run)
 
 ## QUOTA (EST 2026-12-25): EXACTLY 3 exhibits/day + 2 DA pieces/day — never fewer, never more
 (Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
@@ -109,6 +109,10 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-22-robert-s-duncanson/
   (Bishop's draft, editor pass: exhibit layout frontmatter added, wording
   kept; image URLs verified 200; facts checked against SAAM artist record).
+  2026-12-25: confirmed Notman 1864 portrait added (McCord acc. I-11978.1,
+  scan via Dictionary of Canadian Biography, served from repo assets;
+  Bishop found the fetchable file, Cerebro verified depiction + rights
+  framing — museum watermark visible on the scan; noted for EST's gate).
 - Exhibit #3 (Joshua Johnson, 2026-12-23) PUBLISHED —
   https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-23-joshua-johnson/
   (verified 200; AIC work title corrected to the AIC record — the Commons
