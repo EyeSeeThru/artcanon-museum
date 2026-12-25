@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-25 12:10 ET (Cerebro watch, 12:00pm run — digest filed; Rights Ledger (DA p1 replacement) pushed 4885be1; 11am concept-2 + 11:30 draft in flight, verified running)
+Last updated: 2026-12-25 14:35 ET (Cerebro watch, 2:30pm run — Exhibit #8 Brown live (12:39); DA day 3 closed 2/2: Rights Ledger KEPT by EST, piece 2 Roster Explorer pushed 55cb64a pending keep/kill; EST's usefulness bar propagated to all 4 DA crons + da-ideation skill + backlog, verified on VPS; Fri da-experiment running)
 
 ## QUOTA (EST 2026-12-25): EXACTLY 3 exhibits/day + 2 DA pieces/day — never fewer, never more
 (Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
