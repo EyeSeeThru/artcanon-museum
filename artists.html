@@ -34,7 +34,7 @@ permalink: /artists/
     {% assign shown = site.exhibits | where: "artist", a.name %}
     <li>
       {% if shown.size > 0 %}
-        {% for e in shown %}<a href="{{ e.url }}">{{ a.name }}</a>{% endfor %} <span class="shown">— on exhibit</span>
+        {% for e in shown %}<a href="{{ e.url | relative_url }}">{{ a.name }}</a>{% endfor %} <span class="shown">— on exhibit</span>
       {% else %}
         {{ a.name }}
       {% endif %}

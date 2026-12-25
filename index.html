@@ -28,7 +28,7 @@
   <ul>
   {% assign exhibits = site.exhibits | sort: "date" | reverse %}
   {% for e in exhibits %}
-    <li><a href="{{ e.url }}">{{ e.title }}</a><br>
+    <li><a href="{{ e.url | relative_url }}">{{ e.title }}</a><br>
       <span class="date">{{ e.date | date: "%B %-d, %Y" }}</span></li>
   {% endfor %}
   </ul>
