@@ -60,7 +60,12 @@ Last updated: 2026-12-25 ~07:00 ET (Cerebro)
 
 - DAY 3 (2026-12-25), PIECE 1 of 2: "Moiré" — interactive op-art toy
   (backlog #17), concept committed (`_drafts/daily-artifact/2026-12-25.md`).
-  Builder BISHOP, 9am slot; editor pass 21:00 ET (Cerebro final-edits + pushes).
+  Builder BISHOP, 9am slot — BUILD DELIVERED:
+  `_drafts/daily-artifact/2026-12-25-moire.html` (6.0KB). Cerebro-verified:
+  seeds 1/2/3 boot clean (0 errors, 0 requests), moiré fringes visible on
+  screen, arrow-key offset live (mm readout 0.0→2.2, pixels change), fresh-tab
+  seed-1 render pixel-identical (deterministic). Editor edit: removed dead
+  wobble() stub. Final to private repo on filing.
   Monochrome ink/cream — no-rainbow structural. New format in rotation (live
   interference toy; posters/games rested). Museum quota note: exhibit #7
   Savage published 12-25; tonight's slots close the day at 2/2.
