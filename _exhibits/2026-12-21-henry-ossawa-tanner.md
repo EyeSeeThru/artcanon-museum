@@ -39,7 +39,7 @@ Henry Ossawa Tanner (1859–1937) was the first African American painter to win 
 - *The Two Disciples at the Tomb* (c. 1906), Art Institute of Chicago. Public domain (CC0), AIC open access. Caption per AIC terms: Henry Ossawa Tanner. *The Two Disciples at the Tomb*, c. 1906. The Art Institute of Chicago.
 - *The Thankful Poor* (1894), Art Bridges Foundation. A boy and his grandfather saying grace; bought by John T. Morris in 1894, acquired by Art Bridges in 2020. Public domain (Wikimedia Commons).
 
-## Why he matters
+## Context
 
 Tanner worked between American Realism and the French academic tradition, and the ArtCanon portal files him under both its early-American and Harlem Renaissance movements. A PAFA friend of Robert Henri, he later mentored William Edouard Scott and Hale Woodruff. His *Sand Dunes at Sunset, Atlantic City* became the first painting by an African American artist in the White House permanent collection; the Smithsonian American Art Museum holds a major Tanner collection, and a 1973 U.S. stamp honored him.
 
