@@ -1,6 +1,6 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-25 evening (Cerebro) — DAILY ARTIFACT CANCELLED by EST; Deliverables page cancelled + archived; Cerebro now approves museum exhibits himself, EST is never asked. Museum continues at 3 exhibits/day.
+Last updated: 2026-12-25 ~21:00 ET (Cerebro) — DAILY ARTIFACT CANCELLED by EST; Deliverables page cancelled + archived; Cerebro now approves museum exhibits himself, EST is never asked. Museum continues at 3 exhibits/day. Reserve: Barthé edited + publish-ready, held (see LEDGER line).
 
 ## QUOTA (EST 2026-12-25): EXACTLY 3 museum exhibits/day — never fewer, never more. Daily Artifact CANCELLED by EST the same day (see below).
 (Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
@@ -136,7 +136,8 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
   fa9e962, EST verdict pending).
-- LEDGER: 9 entries. Quota: 12-25 = Savage + Brown + Johnson (3 of 3 slots filled).
+- LEDGER: 9 entries. Quota: 12-25 = Savage + Brown + Johnson (3 of 3, FULL — Savage carried the 12-24 7pm slot into the 12-25 date).
+- RESERVE (publish-ready, not committed): Richmond Barthé — editor pass done 12-25 evening (5 images 200 from publisher; roster #15; lead superlative grounded to the sourced newspaper quote; Jamaica 1947 / Ocho Rios 1950 split). File: mini `~/projects/artcanon-reserve/2026-12-25-richmond-barthe.md` (Bishop copy `~/museum/drafts/`). Publish as the first exhibit of the next day a draft slot under-delivers; if 12-26 delivers 3, it rolls to 12-27.
   Brown drafted 11:30am from the linter-remediated prep file — remediation loop
   (linter flags → reformat → OK FOR PRESS → exhibit) now proven end to end.
   Editor pass: 5 images verified 200 from publisher (draft-time 429s were
