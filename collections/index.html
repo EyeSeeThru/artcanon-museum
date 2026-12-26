@@ -1,0 +1,40 @@
+---
+title: Collections
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collections — {{ site.title }}</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-weight:600; letter-spacing:-0.02em; }
+  .accent { color:#e5484d; }
+  .muted { color:#8a8a8a; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul { list-style:none; padding:0; }
+  li { padding:14px 0; border-bottom:1px solid #1e1e1e; }
+  .date { color:#8a8a8a; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a href="{{ "/" | relative_url }}" style="color:#8a8a8a;text-decoration:none;font-size:14px">← {{ site.title }}</a></header>
+  <h1>Collections <span class="accent">/</span> <span class="muted">themed sets from the archive</span></h1>
+  <p class="muted">A new collection each week — a small, themed group of works drawn from the museum's archive, with every image verified public domain or CC0 and every source linked.</p>
+  {% assign cols = site.pages | where: "layout", "collection" | sort: "date" | reverse %}
+  <ul>
+  {% for c in cols %}
+    <li><a href="{{ c.url | relative_url }}">{{ c.title }}</a><br>
+      <span class="date">{{ c.date | date: "%B %-d, %Y" }}{% if c.artists %} · {{ c.artists }}{% endif %}</span><br>
+      <span class="date">{{ c.summary }}</span></li>
+  {% endfor %}
+  </ul>
+  {% if cols.size == 0 %}<p class="muted">First collection coming soon.</p>{% endif %}
+</div>
+</body>
+</html>

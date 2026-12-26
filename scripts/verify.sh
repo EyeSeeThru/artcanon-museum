@@ -48,6 +48,20 @@ for f in "${files[@]}"; do
   done
 done
 
+echo "== 3b. collections (pages under collections/, images from approved hosts)"
+if [ -d collections ]; then
+  for f in collections/*.html; do
+    [ "$(basename "$f")" = "index.html" ] && continue
+    grep -q '^layout: collection' "$f" || note "$f: missing layout: collection"
+    grep -q '^title:' "$f"             || note "$f: missing title"
+    grep -q '^date: 20' "$f"           || note "$f: missing date"
+    grep -oE '<img[^>]+src="[^"]+"' "$f" | sed 's/.*src="//;s/"$//' | while read -r src; do
+      echo "$src" | grep -qE "$approved" || echo "FAIL: $f: image not from an approved host: $src"
+    done
+  done
+  [ -f collections/index.html ] || echo "FAIL: collections/index.html missing"
+fi
+
 echo "== 4. every linked URL reachable"
 # URL regex keeps balanced parentheses (Wikipedia disambiguators).
 urls=$(grep -hoE 'https?://([^( )"<>]|[(][^)]*[)])+' "${files[@]}" "$EXH/LEDGER.md" | grep -v 'eyeseethru.github.io/artcanon' | sort -u)
