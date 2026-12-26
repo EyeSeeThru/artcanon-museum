@@ -1,0 +1,83 @@
+{% comment %}
+Related exhibits (2026-12-26). Scores every other exhibit against this one through the
+roster record in _data/artists.json: shared movement +3, overlapping working years +2
+(birth + 18 to death), shared city +1, shared medium +1. Lists the top four.
+Entries are collected as "score|name|url|reasons" lines joined on a literal \n marker
+(score capped at 9 so the text sort stays numeric), then split back for display.
+{% endcomment %}
+{% assign me = site.data.artists | where: "name", page.artist | first %}
+{% if me %}
+  {% assign my_birth = me.birthYear | plus: 0 %}
+  {% assign my_death = me.deathYear | plus: 0 %}
+  {% assign my_start = my_birth | plus: 18 %}
+  {% assign lines = "" %}
+  {% for e in site.exhibits %}
+    {% if e.artist and e.artist != page.artist %}
+      {% assign other = site.data.artists | where: "name", e.artist | first %}
+      {% if other %}
+        {% assign score = 0 %}
+        {% assign why = "" %}
+        {% for m in me.movements %}
+          {% if other.movements contains m %}
+            {% assign score = score | plus: 3 %}
+            {% case m %}
+              {% when "harlem-renaissance" %}{% assign label = "Harlem Renaissance" %}
+              {% when "wpa-social-realism" %}{% assign label = "WPA social realism" %}
+              {% when "early-american" %}{% assign label = "early American" %}
+              {% else %}{% assign label = m | replace: "-", " " | capitalize %}
+            {% endcase %}
+            {% assign why = why | append: " · " | append: label %}
+          {% endif %}
+        {% endfor %}
+        {% assign o_birth = other.birthYear | plus: 0 %}
+        {% assign o_death = other.deathYear | plus: 0 %}
+        {% if my_birth > 0 and o_birth > 0 and my_death > 0 and o_death > 0 %}
+          {% assign o_start = o_birth | plus: 18 %}
+          {% assign lo = my_start %}
+          {% if o_start > lo %}{% assign lo = o_start %}{% endif %}
+          {% assign hi = my_death %}
+          {% if o_death < hi %}{% assign hi = o_death %}{% endif %}
+          {% assign overlap = hi | minus: lo %}
+          {% if overlap > 0 %}
+            {% assign score = score | plus: 2 %}
+            {% assign why = why | append: " · both active " | append: lo | append: "–" | append: hi %}
+          {% endif %}
+        {% endif %}
+        {% if me.city and other.city == me.city %}
+          {% assign score = score | plus: 1 %}
+          {% assign why = why | append: " · " | append: me.city %}
+        {% endif %}
+        {% for md in me.medium %}
+          {% unless why contains md %}
+            {% if other.medium contains md %}
+              {% assign score = score | plus: 1 %}
+              {% assign why = why | append: " · " | append: md %}
+            {% endif %}
+          {% endunless %}
+        {% endfor %}
+        {% if score > 0 %}
+          {% if score > 9 %}{% assign score = 9 %}{% endif %}
+          {% assign lines = lines | append: score | append: "|" | append: e.artist | append: "|" | append: e.url | append: "|" | append: why | append: "\n" %}
+        {% endif %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if lines != "" %}
+    {% assign ranked = lines | split: "\n" | sort | reverse %}
+    {% assign shown = 0 %}
+    <aside class="related">
+      <h2>Related exhibits</h2>
+      <ul>
+      {% for r in ranked %}
+        {% if shown < 4 %}
+          {% assign parts = r | split: "|" %}
+          {% if parts.size >= 4 %}
+            <li><a href="{{ parts[2] }}">{{ parts[1] }}</a> <span class="meta">— {{ parts[3] | remove_first: " · " }}</span></li>
+            {% assign shown = shown | plus: 1 %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+      </ul>
+    </aside>
+  {% endif %}
+{% endif %}
