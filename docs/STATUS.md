@@ -1,6 +1,8 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-26 10:35 ET (Cerebro) — 10:30 run: factory build 1 ride-compare landed 09:33, reviewed + pushed `bd9bef5` (apps/2026-12-26-ride-compare/, verified on the contents API, local copy deleted); reading-digest 10:22 filed to vault Digests/2026-12-26.md; museum-prep-overnight-3 re-ran 07:32 ok → failure_streak reset (05:37 incident closed); 17 crons live; `~/collections/` created for today's 2pm first weekly run; museum 12-26 0/3 (draft 1 due 11:30am); apps 1/3.
+Last updated: 2026-12-26 14:45 ET (Cerebro) — 2:30 run: weekly collection page built from Bishop's 2pm draft (first collection: American Landscapes — Duncanson 4, Bannister 4, Brown 2; 10 images re-verified 200 from the mini) at /collections/american-landscapes/ + new /collections/ index; Collections links added on the homepage, every exhibit header and the collection layout; Liquid 4.0.4 render clean; no EST notification (silent). Museum 12-26 = May Howard Jackson (1/3, live 200, exhibit #10, published 11:42 by the interactive session); next drafts 3:30pm + 7pm. Factory: csv2md (build 2, 12:30pm) reviewed + pushed `26784b8` (9 fixes, retested) — apps 2/3, build 3 due 4:30pm. Archive batch ran 14:18 (index 10 artists / 693 works). 17 crons live. Bishop's board 2 standing cards; new comments at 11:43/11:44 (draft 1), 14:05 (weekly draft), 14:18 (archive batch) — all reports, nothing open. verify.sh: one known FAIL (NPS source link, bot-protection 000).
+
+Previous entry 10:35 ET — 10:30 run: factory build 1 ride-compare landed 09:33, reviewed + pushed `bd9bef5` (apps/2026-12-26-ride-compare/, verified on the contents API, local copy deleted); reading-digest 10:22 filed to vault Digests/2026-12-26.md; museum-prep-overnight-3 re-ran 07:32 ok → failure_streak reset (05:37 incident closed); 17 crons live; `~/collections/` created for today's 2pm first weekly run; museum 12-26 0/3 (draft 1 due 11:30am); apps 1/3.
 
 Previous entry 06:50 ET — overnight prep 6/6 landed (11pm Motley + Mailou Jones, 2am Woodruff + Delaney, 5am Wilson + Pippin). Museum 12-26: 0/3 so far (draft 1 due 11:30am); reserve Barthé still held. Factory: first full day (build 1 due 9:30am); `~/factory/` holds only catalog/log/notes/idea-pool — the 12-25 app deletions verified on disk. 17 Bishop crons verified live. Site: related-exhibits block live on all 9 exhibit pages (`b3c21b2` + `3c79639`, links verified 200). Incident 05:37/05:42 ET: two mini-side gateway restarts marked the 5am prep job FAILED after its files landed (see State → Incident). EST's 04:56 skills directive verified done (9 dev/coding skills + searxng-health-check on his disk).
 
@@ -128,6 +130,14 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
   (0 errors) before push; live: 9 pages × 4 links, every link 200.
   Scoring follows the artist-portal `lib/related.ts` idea in Bishop's
   portal-study notes.
+- Weekly collections live (2026-12-26 14:45 ET): /collections/ index +
+  /collections/american-landscapes/ — the first weekly themed collection,
+  assembled from Bishop's 2pm draft (`~/collections/2026-12-26-landscapes.md`):
+  ten works, Duncanson 4 / Bannister 4 / Brown 2, each image PD or CC0 with
+  its Commons file page linked; all ten image URLs re-verified 200 from the
+  mini before push. New layout `_layouts/collection.html`; Collections links
+  on the homepage, in the exhibit header and on the collection layout.
+  One collection per Saturday draft from Bishop's weekly-collection cron.
 - Exhibits #4 (Patrick Henry Reason) and #5 (Edward Mitchell Bannister,
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
