@@ -138,6 +138,15 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
   mini before push. New layout `_layouts/collection.html`; Collections links
   on the homepage, in the exhibit header and on the collection layout.
   One collection per Saturday draft from Bishop's weekly-collection cron.
+- verify.sh fixes (2026-12-26 14:45 ET): (a) the approved-image-host list now
+  includes `commons.wikimedia.org/wiki/Special:FilePath/` — exhibits #7 and #9
+  publish six images from that path (Wikimedia's own redirect to the same
+  PD/CC0 file), all 200; the check's list had lagged the published site.
+  (b) The Met collection API `/v1/search` was retired 2026-10-01 (410 Gone,
+  all queries) — the Grafton Tyler Brown exhibit's source link moved to
+  `/v1.1/search` (200, same 52 object IDs, claim unchanged). Remaining FAIL in
+  verify.sh: the NPS page for Sargent Johnson returns 000 from mini and VPS
+  (bot protection; nps.gov root answers).
 - Exhibits #4 (Patrick Henry Reason) and #5 (Edward Mitchell Bannister,
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed

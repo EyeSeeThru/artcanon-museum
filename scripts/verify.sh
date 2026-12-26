@@ -35,7 +35,7 @@ diff <(echo "$ledger_slugs") <(echo "$file_slugs") | grep '^>' | sed 's/^> /exhi
 [ -z "$(diff <(echo "$ledger_slugs") <(echo "$file_slugs"))" ] || fail=1
 
 echo "== 3. image sources: approved hosts (PRD rights policy) or existing local asset"
-approved='^(https://upload\.wikimedia\.org/|https://images\.artic\.edu/|https://www\.artic\.edu/iiif/|https://images\.metmuseum\.org/|https://collectionapi\.metmuseum\.org/)'
+approved='^(https://upload\.wikimedia\.org/|https://commons\.wikimedia\.org/wiki/Special:FilePath/|https://images\.artic\.edu/|https://www\.artic\.edu/iiif/|https://images\.metmuseum\.org/|https://collectionapi\.metmuseum\.org/)'
 for f in "${files[@]}"; do
   grep -oE '<img[^>]+src="[^"]+"' "$f" | sed 's/.*src="//;s/"$//' | while read -r src; do
     if echo "$src" | grep -q "{{"; then
