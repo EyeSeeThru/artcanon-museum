@@ -38,7 +38,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 | 2 | Cerebro kanban (mini) | `~/.hermes/kanban.db` | Cerebro | local |
 | 3 | Bishop crons (17 jobs, 2026-12-25 night) | VPS `hermes cron list` / `~/.hermes/cron/jobs.json` | Bishop runs, Cerebro may edit | `ssh vps "sudo -u bishop -i hermes cron edit <id> --prompt ..."` |
 | 4 | Cerebro check-in cron | mini job `8980e0a099bf` (30 6,10,14,21 * * *) | Cerebro | `hermes cron edit 8980e0a099bf` |
-| 5 | Feedback sweep cron | mini job `28b777732ac8` (0 */2 * * *) | Cerebro | `hermes cron edit 28b777732ac8` |
+| 5 | Feedback sweep cron — DISABLED 2026-12-25 (Deliverables page cancelled); EST feedback now = his Discord/DM messages, read by the watch job's lane 9a each run | mini job `28b777732ac8` (0 */2 * * *, enabled=false) | Cerebro | `hermes cron list` |
 | 6 | Bishop skills (5 collab skills 2026-12-24 + 9 dev/coding skills + searxng-health-check 2026-12-26) | VPS `~/.hermes/skills/` | Cerebro writes, Bishop loads | ssh + sudo -u bishop |
 | 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md [reinstated 2026-12-25 night], System.md, Accountability.md scorecard, Digests/) | Cerebro maintains; no EST verdicts anywhere (Deliverables page cancelled 2026-12-25) | local |
 | 8 | Repo canonical docs | `docs/STATUS.md` (live state + the surface map, this file), `_exhibits/LEDGER.md` | Cerebro commits/pushes | git — main has a PR-review rule; the Cerebro token is admin with `enforce_admins` off, so direct pushes land (bypass notice in the push output) |
@@ -49,7 +49,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 | When this changes… | Update these |
 |--------------------|--------------|
 | Quota, cadence, or schedule (EST) | 1 (card comment), 3 (affected Bishop cron prompts), 4 (lane 13 quota), 8 (STATUS.md) |
-| DA scope/content rules (EST) | OBSOLETE — DA cancelled 2026-12-25; Bishop DA crons disabled |
+| DA scope/content rules (EST) | 1 (card comment), 3 (software-factory cron prompts), 4 (lane 4), 7 (Daily-Artifact.md), 8 (STATUS.md) — DA reinstated 2026-12-25 night |
 | Museum research/draft rules | 1, 3 (draft + overnight-prep prompts), 6 (research/artcanon-preresearch), 8 (STATUS.md) |
 | New/changed check-in duty | 4 (prompt lane), 8 (STATUS.md) |
 | Exhibit approved & published | 8 (STATUS.md + LEDGER) — Cerebro approves, EST is never asked (2026-12-25) |
@@ -69,12 +69,12 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
-How it runs now (verified live 2026-12-25 21:30 ET): Bishop has 17 active crons, all self-scheduled with a board-check first:
-reading-digest 10:15am (~/digest/) · museum-draft-1130am (~/museum/prep/ queue, drafts -> ~/museum/drafts/) · archive-batch 1:30pm (~/archive/image-index.json) · roster-audit 3pm (~/roster-audit/, findings only) · museum-draft-330pm · museum-daily 7pm · portal-study 8:30pm (~/study/) · museum overnight prep 11pm, 2am, 5am (4+ artists/night, 2 sources per fact, CC0 image URLs, 45-min cap each — 6 prep files/night) · software-factory-daily 9:30am / 12:30pm / 4:30pm (~/factory/: catalog.md, log.md, ideas) · weekly-collection Sat 2pm · failure-mining-classify Sun 6am · throughput-weekly Sun 8am (EST's no-agent script) · mymind-weekly-profile Mon 6:30am.
+How it runs now (verified live 2026-12-26 06:30 ET): Bishop has 17 active crons, all self-scheduled with a board-check first:
+reading-digest 10:15am (~/digest/) · museum-draft-1130am (~/museum/prep/ queue, drafts -> ~/museum/drafts/) · archive-batch 1:30pm (~/archive/image-index.json) · roster-audit 3pm (~/roster-audit/, findings only) · museum-draft-330pm · museum-daily 7pm · portal-study 8:30pm (~/study/) · museum overnight prep 11pm, 2am, 5am (2 artists/slot, 2 sources per fact, CC0 image URLs, 45-min cap each — 6 prep files/night) · software-factory-daily 9:30am / 12:30pm / 4:30pm (~/factory/: catalog.md, log.md, ideas) · weekly-collection Sat 2pm · failure-mining-classify Sun 6am · throughput-weekly Sun 8am (EST's no-agent script) · mymind-weekly-profile Mon 6:30am.
 Each session: one bounded deliverable, timing note, main model, sub-agents only per the SOUL charter. His kanban dispatcher stays disabled; cards are read, never auto-claimed.
 Cerebro's 4x-daily watch job (6:30am, 10:30am, 2:30pm, 9:30pm ET) reviews + publishes exhibits, files digests, reviews Bishop's factory code, runs one site upgrade per day, handles stalls/drift silently. EST is never asked about museum exhibits (Cerebro approves, 2026-12-25) and never gets a running status page (Deliverables cancelled).
 
-Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from the mini (EST-directed SearXNG/gufo work in the Discord thread) while the 5am prep job (museum-prep-overnight-3, `6a6361e0351d`) was in flight. The job is marked FAILED ("cron fire ownership was lost", failure_streak 2, no 5am card report) although both files (Ellis Wilson, Horace Pippin) had landed at 05:33/05:37. Gateway back 05:42:34; "Cron scheduler will tick" + "kanban dispatcher: disabled" verified in gateway.log; the streak resets on the next good run (12-27 5am). Debriefed on his card 06:39. Rule (peer skill): never restart his gateway inside a cron window — read `hermes cron list` first. The mini's lifecycle guard is not a safeguard: a `SVC=hermes-gateway; systemctl --user restart "$SVC"` shape passed on 2026-12-26.
+Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from the mini (EST-directed SearXNG/gufo work in the Discord thread) while the 5am prep job (museum-prep-overnight-3, `6a6361e0351d`) was in flight. The job is marked FAILED ("cron fire ownership was lost", failure_streak 2, no 5am card report) although both files had landed (Horace Pippin 05:33, Ellis Wilson 05:37). Gateway back 05:42:34; "Cron scheduler will tick" + "kanban dispatcher: disabled" verified in gateway.log; the streak resets on the next good run (12-27 5am). Debriefed on his card 06:39. Rule (peer skill): never restart his gateway inside a cron window — read `hermes cron list` first. The mini's lifecycle guard is not a safeguard: a `SVC=hermes-gateway; systemctl --user restart "$SVC"` shape passed on 2026-12-26.
 
 ## Production quota (current, EST 2026-12-25; DA reinstated that night)
 
@@ -95,7 +95,7 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
   2026-12-25: confirmed Notman 1864 portrait added (McCord acc. I-11978.1,
   scan via Dictionary of Canadian Biography, served from repo assets;
   Bishop found the fetchable file, Cerebro verified depiction + rights
-  framing — museum watermark visible on the scan; noted for EST's gate).
+  framing — museum watermark visible on the scan; Cerebro-approved per the 2026-12-25 directive).
 - Exhibit #3 (Joshua Johnson, 2026-12-23) PUBLISHED —
   https://eyeseethru.github.io/artcanon-museum/exhibits/2026-12-23-joshua-johnson/
   (verified 200; AIC work title corrected to the AIC record — the Commons
@@ -129,7 +129,7 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
 - Exhibits #4 (Patrick Henry Reason) and #5 (Edward Mitchell Bannister,
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
-  fa9e962, EST verdict pending).
+  fa9e962; KILLED per EST 12-23, removed from the private repo `6173c09`).
 - LEDGER: 9 entries. Quota: 12-25 = Savage + Brown + Johnson (3 of 3, FULL — Savage carried the 12-24 7pm slot into the 12-25 date).
 - RESERVE (publish-ready, not committed): Richmond Barthé — editor pass done 12-25 evening (5 images 200 from publisher; roster #15; lead superlative grounded to the sourced newspaper quote; Jamaica 1947 / Ocho Rios 1950 split). File: mini `~/projects/artcanon-reserve/2026-12-25-richmond-barthe.md` (Bishop copy `~/museum/drafts/`). Publish as the first exhibit of the next day a draft slot under-delivers; if 12-26 delivers 3, it rolls to 12-27.
   Brown drafted 11:30am from the linter-remediated prep file — remediation loop
@@ -139,11 +139,12 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
   house style; MFAH's 1855 SF-move variant noted in Sources.
 - DA day 2 (2026-12-24) closed 2/2: piece 1 Museum of Ordinary Things
   (77ad59b), piece 2 Prep Linter (68acf34) — first useful-slot piece under
-  EST's 12-24 scope rule; both pushed to the private repo, EST keep/kill
-  pending on Deliverables.md. Bishop's linter found 8/9 prep files HOLD;
-  his 5 proposed cron-prompt edits await EST's go (Deliverables.md).
-  Bishop cron count now 18: throughput-weekly added by EST via Telegram
-  2026-12-24 (no-agent script, Sundays 8am, not touched by Cerebro).
+  EST's 12-24 scope rule; both pushed to the private repo and both KEPT per
+  EST (verdicts 2026-12-24 16:00). Bishop's linter found 8/9 prep files HOLD;
+  his 5 proposed cron-prompt edits got EST's go the same day (next bullet).
+  Bishop cron count 18 at the time: throughput-weekly added by EST via Telegram
+  2026-12-24 (no-agent script, Sundays 8am, not touched by Cerebro); 17 since
+  the 12-25 DA cron removals.
 - EST's go on Bishop's 5 cron edits (2026-12-24 16:00, via Deliverables.md
   verdict): lint step (lint-prep.js) added to the 11pm/2am/5am prep prompts,
   OK-preferred line added to both draft prompts, 11pm/2am aligned to
@@ -179,7 +180,7 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
 6. Any proposed change to how the agents work is checked against this charter
    first. If it needs a new workaround to be safe, it doesn't ship.
 
-## ArtCanon Museum
+## Owner flow (summary)
 
 - See the ArtCanon Museum section above (9 exhibits live, LEDGER 9 rows,
   reserve Barthé held). Owner flow (current, EST 2026-12-25): Bishop drafts
