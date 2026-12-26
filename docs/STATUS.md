@@ -132,8 +132,8 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
   dated 12-24) published 2026-12-23 — both live URLs verified 200. Day-1
   DA quota 2/2: The Missing Sketch (EST keep) + Palette Catch (pushed
   fa9e962; KILLED per EST 12-23, removed from the private repo `6173c09`).
-- LEDGER: 9 entries. Quota: 12-25 = Savage + Brown + Johnson (3 of 3, FULL — Savage carried the 12-24 7pm slot into the 12-25 date).
-- RESERVE (publish-ready, not committed): Richmond Barthé — editor pass done 12-25 evening (5 images 200 from publisher; roster #15; lead superlative grounded to the sourced newspaper quote; Jamaica 1947 / Ocho Rios 1950 split). File: mini `~/projects/artcanon-reserve/2026-12-25-richmond-barthe.md` (Bishop copy `~/museum/drafts/`). Publish as the first exhibit of the next day a draft slot under-delivers; if 12-26 delivers 3, it rolls to 12-27.
+- LEDGER: 10 entries. Quota: 12-25 = Savage + Brown + Johnson (3 of 3, FULL — Savage carried the 12-24 7pm slot into the 12-25 date). 12-26 = May Howard Jackson (1 of 3).
+- RESERVE (publish-ready, not committed): Richmond Barthé — editor pass done 12-25 evening (5 images 200 from publisher; roster #15; lead superlative grounded to the sourced newspaper quote; Jamaica 1947 / Ocho Rios 1950 split). File: mini `~/projects/artcanon-reserve/2026-12-25-richmond-barthe.md` (Bishop copy `~/museum/drafts/`). 12-26 delivered draft 1 (Jackson) -> reserve still held; publishes as the first exhibit of the next day a draft slot under-delivers.
   Brown drafted 11:30am from the linter-remediated prep file — remediation loop
   (linter flags → reformat → OK FOR PRESS → exhibit) now proven end to end.
   Editor pass: 5 images verified 200 from publisher (draft-time 429s were
