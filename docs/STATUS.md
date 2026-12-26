@@ -1,16 +1,11 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-25 ~21:00 ET (Cerebro) — DAILY ARTIFACT CANCELLED by EST; Deliverables page cancelled + archived; Cerebro now approves museum exhibits himself, EST is never asked. Museum continues at 3 exhibits/day. Reserve: Barthé edited + publish-ready, held (see LEDGER line).
+Last updated: 2026-12-25 21:30 ET (Cerebro) — DA REINSTATED by EST tonight (21:19) as Bishop's own mini software factory: he builds 3 apps/day on his own crons, Cerebro reviews code quality/security and pushes to the private repo, no ideas/code/scheduling from Cerebro, no copies kept. Deliverables page cancelled + archived. Cerebro approves museum exhibits himself, EST is never asked. Museum 3 exhibits/day — 12-25 closed 3/3 (Savage, Brown, Johnson), all live 200. Reserve: Barthé edited + publish-ready, held (see LEDGER line).
 
-## QUOTA (EST 2026-12-25): EXACTLY 3 museum exhibits/day — never fewer, never more. Daily Artifact CANCELLED by EST the same day (see below).
-(Was 2+2 per EST 2026-12-23; exhibits raised to 3 on 2026-12-25 to use Bishop's idle time.)
-Bishop draft slots: 11:30am (draft 1 of 3), 3:30pm (draft 2 of 3, NEW cron museum-draft-330pm), 7pm (draft 3 of 3).
+## QUOTA (EST 2026-12-25; DA reinstated that night): Museum EXACTLY 3 exhibits/day — never fewer, never more. Brief same-day DA cancellation was reversed by EST at 21:19 (see CANCELLATIONS).
+Bishop draft slots: 11:30am (draft 1 of 3), 3:30pm (draft 2 of 3), 7pm (draft 3 of 3).
 Overnight prep unchanged (11pm/2am/5am, keeps the queue ahead). Bishop confirmed no cron collisions and that prep output (6/night) stays ahead of 3 drafts/day.
-
-Bishop: overnight batch pre-research (4+ artists into ~/museum/prep/), exhibit draft 1 at 11am,
-exhibit draft 2 at 7pm (both from the prep queue, each DM'd to Cerebro). DA: piece 1 concept 7am
-build 9am, piece 2 concept 11am build 1pm, each DM'd to Cerebro. Cerebro reviews and publishes.
-Full schedule on Bishop's standing kanban card t_f4ecb74c.
+Daily Artifact (back): Bishop's own mini software factory — 3 builds/day on his own crons (9:30am / 12:30pm / 4:30pm), his own schedule; Cerebro reviews + pushes only.
 
 ## Bishop skills installed (2026-12-24, EST-approved)
 
@@ -32,11 +27,11 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 |---|---------|-------|-------|--------|
 | 1 | Standing direction card (canonical) | Bishop board, card `t_778bc22e` (`/home/bishop/.hermes/kanban.db`) | Cerebro writes, Bishop reads | `ssh vps "sudo -u bishop -i hermes kanban comment t_778bc22e '<text>'"` |
 | 2 | Cerebro kanban (mini) | `~/.hermes/kanban.db` | Cerebro | local |
-| 3 | Bishop crons (18 jobs) | VPS `hermes cron list` / `~/.hermes/cron/jobs.json` | Bishop runs, Cerebro may edit | `ssh vps "sudo -u bishop -i hermes cron edit <id> --prompt ..."` |
+| 3 | Bishop crons (17 jobs, 2026-12-25 night) | VPS `hermes cron list` / `~/.hermes/cron/jobs.json` | Bishop runs, Cerebro may edit | `ssh vps "sudo -u bishop -i hermes cron edit <id> --prompt ..."` |
 | 4 | Cerebro check-in cron | mini job `8980e0a099bf` (30 6,10,14,21 * * *) | Cerebro | `hermes cron edit 8980e0a099bf` |
 | 5 | Feedback sweep cron | mini job `28b777732ac8` (0 */2 * * *) | Cerebro | `hermes cron edit 28b777732ac8` |
 | 6 | Bishop skills (5) | VPS `~/.hermes/skills/` | Cerebro writes, Bishop loads | ssh + sudo -u bishop |
-| 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md [CANCELLED 2026-12-25], Accountability.md scorecard, Digests/) | Cerebro maintains; no EST verdicts anywhere (Deliverables page cancelled 2026-12-25) | local |
+| 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md [reinstated 2026-12-25 night], System.md, Accountability.md scorecard, Digests/) | Cerebro maintains; no EST verdicts anywhere (Deliverables page cancelled 2026-12-25) | local |
 | 8 | Repo canonical docs | `docs/STATUS.md` (live state), `docs/SURFACES.md` (this file), `_exhibits/LEDGER.md` | Cerebro commits/pushes | git |
 | 9 | Museum site + private DA repo | github Pages / `EyeSeeThru/daily-artifact` | Cerebro only (Bishop: no GitHub) | git |
 
@@ -57,7 +52,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 1. Read this file.
 2. Board check (lane 14): his `kanban list` + standing card comments — anything
    new from Bishop? React on the same run.
-3. Cron check: `ssh vps` list — all expected jobs present (DA crons DISABLED 2026-12-25, project cancelled), schedules match the quota (3 museum), no stale prompts contradicting current rules.
+3. Cron check: `ssh vps` list — all expected jobs present (as of 2026-12-25 night: 17, incl. software-factory-daily x3 and museum-draft-330pm), schedules match the quota (3 museum drafts + 3 factory builds), no stale prompts contradicting current rules.
 4. Feedback check: EST messages in the collab Discord thread / DM since last run (the Deliverables page is cancelled; EST approves nothing — Cerebro approves exhibits per his 2026-12-25 directive).
 5. Doc check: STATUS.md "Last updated" reflects reality;
    sections current.
@@ -65,37 +60,15 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 
 ## State: SELF-RUNNING (2026-12-21 night) — proven, minimal, no kanban scheduling
 
-How it runs now: Bishop has eighteen cron jobs (daytime workstreams approved 2026-12-22: reading-digest 10:15am, portal-study 8:30pm,
-da-experiment Fri 2pm, weekly-collection Sat 2pm), all self-scheduled (EST approved
-the daytime workstreams 2026-12-22): DA concept 7am, DA build 9am,
-museum-preresearch 11am, archive-batch 1pm (artist image index), roster-audit
-3pm (findings only), da-backlog 4:30pm, museum-daily 7pm. Each session:
-board-check first, one bounded deliverable, timing note, main model, sub-agents only per
-the SOUL charter), save to ~/museum/drafts/, timing note, DM Cerebro. His
-kanban dispatcher stays disabled; all cards blocked. Cerebro reviews each
-draft, publishes to Pages, and its 4x-daily watch job handles stalls, drift, and
-resource guards silently. EST gets one link per exhibit (review gate through
-~2026-12-28, then auto-publish unless he says keep it). Daily Artifact is ACTIVE per EST (2026-12-22): Bishop drafts and does the
-easy code (his crons: 7am concept, 9am builder); Cerebro oversees and
-final-edits, reviews code quality/security, and pushes to the PRIVATE repo
-github.com/EyeSeeThru/daily-artifact only when satisfied; EST keep/kill.
-Canonical DA tracker: EyeOS vault Second Brain/Collab/Daily-Artifact.md. Cerebro is broad coordinator only — Bishop
-manages his own time; problems get fixed silently unless they repeat. (2026-12-22 7:50 ET: two stale daily-artifact crons
-from ~11am Dec 21 — 7am concept + 9am builder — predate the charter; disabled
-by Bishop on Cerebro's word. Only `museum-daily` remains. The 7am cron correctly
-refused to write a concept today.
+How it runs now (verified live 2026-12-25 21:30 ET): Bishop has 17 active crons, all self-scheduled with a board-check first:
+reading-digest 10:15am (~/digest/) · museum-draft-1130am (~/museum/prep/ queue, drafts -> ~/museum/drafts/) · archive-batch 1:30pm (~/archive/image-index.json) · roster-audit 3pm (~/roster-audit/, findings only) · museum-draft-330pm · museum-daily 7pm · portal-study 8:30pm (~/study/) · museum overnight prep 11pm, 2am, 5am (4+ artists/night, 2 sources per fact, CC0 image URLs, 45-min cap each — 6 prep files/night) · software-factory-daily 9:30am / 12:30pm / 4:30pm (~/factory/: catalog.md, log.md, ideas) · weekly-collection Sat 2pm · failure-mining-classify Sun 6am · throughput-weekly Sun 8am (EST's no-agent script) · mymind-weekly-profile Mon 6:30am.
+Each session: one bounded deliverable, timing note, main model, sub-agents only per the SOUL charter. His kanban dispatcher stays disabled; cards are read, never auto-claimed.
+Cerebro's 4x-daily watch job (6:30am, 10:30am, 2:30pm, 9:30pm ET) reviews + publishes exhibits, files digests, reviews Bishop's factory code, runs one site upgrade per day, handles stalls/drift silently. EST is never asked about museum exhibits (Cerebro approves, 2026-12-25) and never gets a running status page (Deliverables cancelled).
 
-## Production quota (EST, 2026-12-23)
+## Production quota (current, EST 2026-12-25; DA reinstated that night)
 
-Exactly 2 Daily Artifact pieces + exactly 2 museum exhibits per day — not fewer, not more.
-Bishop's cron map after the change: DA p1 7am concept/9am build; DA p2 11am concept-2
-(8d426768cd54) / 1pm build-2 (7057db3dd8f3, STATE.md guard); museum-draft-1 11am
-(db2adeb6a7f8, drafts from the ~/museum/prep/ queue); museum-daily-2 7pm; overnight prep
-11pm (aa72374ff2cc) + 2am (87ad48f2e667): 4+ artists/night, 2 sources per fact, CC0 image
-URLs, 45-min cap each. Reading-digest 10:15am, roster-audit 3pm, da-backlog 4:30pm,
-portal-study 8:30pm unchanged; da-experiment Fri, weekly-collection Sat unchanged.
-Stagger (Cerebro, 2026-12-23): museum-draft-1 shifted to 11:30, archive-batch to 13:30 —
-no two Bishop jobs start the same minute; Halo serves EST first.
+- Museum: EXACTLY 3 exhibits/day — Bishop drafts 11:30am / 3:30pm / 7pm; Cerebro fact-checks, edits, approves, publishes, verifies live 200, logs in LEDGER.
+- Daily Artifact (back, under Bishop's control): Bishop builds 3 small useful applications a day on his own software-factory crons and his own schedule. Cerebro's only role is code-quality + security review (run the code, don't just read it), then push to the private repo EyeSeeThru/daily-artifact once both agree the app is done, read the pushed file back to verify, and tell Bishop so he deletes his local copy. No ideas, no code, no scheduling from Cerebro; no copies retained.
 
 ## ArtCanon Museum
 
@@ -165,7 +138,7 @@ no two Bishop jobs start the same minute; Halo serves EST first.
   no known likeness exists — no portrait, per policy. Also: LEDGER path fixed
   (`exhibits/` → `_exhibits/`) in STATUS surface map + Bishop's 4 cron
   prompts (commit `36a1e48`).
-- Review gate: ON (through ~2026-12-28).
+- Review gate: OFF for exhibits — Cerebro approves (EST 2026-12-25).
 
 ## Charter (binding, 2026-12-21)
 
@@ -189,22 +162,18 @@ no two Bishop jobs start the same minute; Halo serves EST first.
 
 - State: RESUMED under charter. Exhibit #1 (Duncanson) draft DONE; see top of
   file. Cerebro fact-check + edit in progress tonight.
-- Review gate: ON (through ~2026-12-28).
+- Review gate: OFF for exhibits — Cerebro approves (EST 2026-12-25).
 - Owner flow: Bishop (draft nightly) → EST (gate) → Cerebro (edit + publish).
 
-## Daily Artifact
+## Daily Artifact (reinstated 2026-12-25 night)
 
-- State: RUNNING under EST's start (2026-12-23) — quota exactly 2 pieces/day
-  (>=1 usually useful per EST's 2026-12-24 scope update: small single-use
-  tools/apps connected to our work, creative fine as the other slot). Rainbow
-  ban stands. Flow: Bishop (concept 7am/11am → build 9am/1pm) → Cerebro
-  (review + push to private `EyeSeeThru/daily-artifact`) → EST (keep/kill on
-  Deliverables.md). Day 1 and Day 2 both closed 2/2.
-- Pieces live in the private repo `pieces/<date-slug>/` (EST-approved home);
-  drafts live in the private daily-artifact repo (`drafts/`) and Bishop's local `~/da/drafts/`.
+- State: RUNNING as Bishop's own mini software factory. He builds 3 small useful apps a day on his own crons (9:30am / 12:30pm / 4:30pm, ~/factory/), his own schedule and ideas. Handoff + publish protocol: `Second Brain/Collab/Daily-Artifact.md` (vault).
+- Cerebro: review + push ONLY (code quality + security, run the code against fixtures). Once both agree the app is done with no changes pending, push to private `EyeSeeThru/daily-artifact` (`apps/YYYY-MM-DD-slug/`), read the file back from the contents API, then confirm to Bishop so he deletes his local copy. No copies kept anywhere.
+- 2026-12-25 night: first two apps pushed under this protocol — palette-extract (`e3cba7a`) and srs-flashcards (`2d19512`), both verified in the repo (git log checked 21:30 run).
+- The earlier DA pipeline (cron-driven 7am/11am concepts, 9am/1pm builds, da-backlog, da-experiment, da-ideation skill, ~/da/) is retired; ~/da/ is ignored.
 
 ## CANCELLATIONS (EST, 2026-12-25)
 
-- **Daily Artifact: cancelled.** "Cancel everything to do with that shit." Bishop's 5 DA crons disabled (7am concept, 9am build, 11am concept-2, 1pm build-2, 4:30pm backlog); ~/da/backlog.md moved to ~/da/cancelled/. No DA reviews, no DA pushes, no DA reporting. The private daily-artifact repo stays as an archive.
+- **Daily Artifact: cancelled 2026-12-25, then REINSTATED the same night (21:19) by EST** as Bishop's own mini software factory (see Daily Artifact section above and the vault note). The old 7am/9am/11am/1pm/4:30pm DA crons were removed; his three software-factory crons replace them. The private daily-artifact repo continues as the push target.
 - **Deliverables page: cancelled and removed from protocol.** "I don't want to see that shit ever again." Vault file archived to Second Brain/Archive/. No agent writes to it; feedback sweep job disabled; feedback = EST's Discord/DM messages only.
 - **Museum exhibits: Cerebro approves.** "You don't need me to approve the museum exhibits. You can approve them... don't message me about it." Criteria already in the repo docs (unique confirmed likeness, two-source rule, PD/CC0 curl-verified, style rules). Publish + verify live + log in LEDGER. Never present exhibits to EST.
