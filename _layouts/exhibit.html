@@ -26,12 +26,18 @@
   .related { margin-top:48px; padding-top:8px; border-top:1px solid #1e1e1e; }
   .related h2 { font-size:18px; color:#8a8a8a; font-weight:500; text-transform:uppercase; letter-spacing:0.08em; }
   .related li { padding:8px 0; border-bottom:none; font-size:15px; }
+  .exhibit-nav { display:flex; gap:24px; justify-content:space-between; margin-top:40px; padding-top:16px; border-top:1px solid #1e1e1e; font-size:15px; }
+  .exhibit-nav > div { flex:1; }
+  .exhibit-nav .nav-older { text-align:right; }
+  .exhibit-nav .nav-label { color:#8a8a8a; font-size:12px; text-transform:uppercase; letter-spacing:0.08em; }
+  .exhibit-nav .nav-date { display:block; color:#8a8a8a; font-size:13px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header><a href="{{ "/" | relative_url }}">← {{ site.title }}</a> &nbsp;·&nbsp; <a href="{{ "/collections/" | relative_url }}">Collections</a></header>
   {{ content }}
+  {% include exhibit-nav.html %}
   {% include related.html %}
 </div>
 </body>

@@ -1,0 +1,32 @@
+{% comment %}
+Previous/next exhibit navigation (2026-12-27). Same order as the homepage list
+(site.exhibits sorted by date, newest first), so "Previous" walks back up the
+archive the way the homepage reads, "Next" moves down it.
+{% endcomment %}
+{% assign exhibits = site.exhibits | sort: "date" | reverse %}
+{% assign my_idx = -1 %}
+{% for e in exhibits %}
+  {% if e.url == page.url %}{% assign my_idx = forloop.index0 %}{% endif %}
+{% endfor %}
+{% if my_idx >= 0 %}
+  {% assign newer_i = my_idx | minus: 1 %}
+  {% assign older_i = my_idx | plus: 1 %}
+  <nav class="exhibit-nav">
+    <div class="nav-newer">
+    {% if newer_i >= 0 %}
+      {% assign n = exhibits[newer_i] %}
+      <span class="nav-label">← Previous</span><br>
+      <a href="{{ n.url | relative_url }}">{{ n.title }}</a>
+      <span class="nav-date">{{ n.date | date: "%B %-d, %Y" }}</span>
+    {% endif %}
+    </div>
+    <div class="nav-older">
+    {% if older_i < exhibits.size %}
+      {% assign o = exhibits[older_i] %}
+      <span class="nav-label">Next →</span><br>
+      <a href="{{ o.url | relative_url }}">{{ o.title }}</a>
+      <span class="nav-date">{{ o.date | date: "%B %-d, %Y" }}</span>
+    {% endif %}
+    </div>
+  </nav>
+{% endif %}
