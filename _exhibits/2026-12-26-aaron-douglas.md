@@ -63,7 +63,7 @@ His print work lived in the movement's organs: The Crisis (NAACP) and Opportunit
 - [Encyclopedia Britannica: Aaron Douglas](https://www.britannica.com/biography/Aaron-Douglas) — via prep file (bot-walled 403; cited there for "father of African-American art" and career span).
 - [National Gallery of Art](https://www.nga.gov/collection/art-object-page.166444.html) — via prep file (bot-walled 403; Into Bondage 1936).
 - [American National Biography](http://www.anb.org/articles/17/17-00233.html) — via prep file (bot-walled 403; parents, Nebraska, SATC episode, Barnes Fellowship 1928, Rosenwald fellowships 1937–38).
-- [BlackPast: Aaron Douglas](https://www.blackpast.org/african-american-history/douglas-aaron-1899-1979/) — via prep file; source of the single-sourced "first BFA" claim (excluded from text) and the "joined Fisk faculty 1930" dating (superseded, see Disputes).
+- [BlackPast: Aaron Douglas](https://blackpast.org/african-american-history/douglas-aaron-1898-1979/) — via prep file (URL re-pointed 2026-12-26: BlackPast's page id changed, old slug 404); source of the single-sourced "first BFA" claim (excluded from text) and the "joined Fisk faculty 1930" dating (superseded, see Disputes).
 - [NYPL: Aaron Douglas's Magisterial Aspects of Negro Life](http://exhibitions.nypl.org/treasures/items/show/170) — via prep file (PWAP commissioning, Countee Cullen Branch).
 - [Kennedy Center: Aaron Douglas](https://www.kennedy-center.org/education/resources-for-educators/classroom-resources/media-and-artists/artists/aaron-douglas/) — via prep file (PWAP attribution).
 - [Tennessee Encyclopedia](https://tennesseeencyclopedia.net/entries/aaron-douglas) — via prep file (429 at draft time; Fisk years).
