@@ -1,0 +1,58 @@
+---
+permalink: /movements/
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} — movements</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-weight:600; letter-spacing:-0.02em; margin-bottom:4px; }
+  h2 { font-size:18px; color:#8a8a8a; font-weight:500; text-transform:uppercase; letter-spacing:0.08em; margin-top:36px; }
+  .accent { color:#e5484d; }
+  .muted { color:#8a8a8a; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul { list-style:none; padding:0; }
+  li { padding:10px 0; border-bottom:1px solid #1e1e1e; }
+  .meta { color:#8a8a8a; font-size:14px; }
+  .back { margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Movements</h1>
+  <p class="muted">The ArtCanon roster's movements, with every live exhibit filed under each. Links go to exhibits; counts are roster members.</p>
+  {% assign movement_names = "black-arts-movement\ncontemporary\nearly-american\nharlem-renaissance\nspiral-group\nwpa-social-realism" | split: "\n" %}
+  {% assign labels = "Black Arts Movement\nContemporary\nEarly American\nHarlem Renaissance\nSpiral Group\nWPA Social Realism" | split: "\n" %}
+  {% for i in (0..5) %}
+    {% assign m = movement_names[i] %}
+    {% assign roster = site.data.artists | where_exp: "a", "a.movements contains m" %}
+    {% if roster.size > 0 %}
+      {% assign shown = site.exhibits | where_exp: "e", "false" %}
+      {% for e in site.exhibits %}
+        {% assign ea = site.data.artists | where: "name", e.artist | first %}
+        {% if ea and ea.movements contains m %}
+          {% assign shown = shown | push: e %}
+        {% endif %}
+      {% endfor %}
+      <h2>{{ labels[i] }} <span class="meta">· {{ roster.size }} in roster · {{ shown.size }} on exhibit</span></h2>
+      <ul>
+      {% for e in shown %}
+        <li><a href="{{ e.url | relative_url }}">{{ e.artist }}</a> <span class="meta">— {{ e.title }} · {{ e.date | date: "%B %-d, %Y" }}</span></li>
+      {% endfor %}
+      {% if shown.size == 0 %}
+        <li class="meta">Nothing exhibited from this movement yet.</li>
+      {% endif %}
+      </ul>
+    {% endif %}
+  {% endfor %}
+  <p class="back"><a href="{{ site.baseurl }}/">← Back to today's exhibit</a> · <a href="{{ site.baseurl }}/artists/">Artist index</a> · <a href="{{ site.baseurl }}/search/">Search</a></p>
+</div>
+</body>
+</html>
