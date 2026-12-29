@@ -21,11 +21,20 @@ Delaney was born in Knoxville, Tennessee, in 1901. Lloyd Branson, a Knoxville ar
 
 He moved to New York in 1929. He lived first in Harlem and later in Greenwich Village, where he painted Greene Street repeatedly. To support himself, he did custodial work at the Whitney Museum and taught art part-time; Wikipedia also describes guard, telephone-operator, and gallery-attendant work. ([Smithsonian American Art Museum](https://americanart.si.edu/artist/beauford-delaney-1186); [Johnson Collection](https://thejohnsoncollection.org/artist/beauford-delaney); [Wikipedia](https://en.wikipedia.org/wiki/Beauford_Delaney))
 
+<figure>
+  <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Beauford_Delaney_LCCN2004662791.jpg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Portrait_of_Beauford_Delaney_LCCN2004662791.jpg" alt="Second portrait of Beauford Delaney, Library of Congress Van Vechten photograph">
+  </a>
+  <figcaption>A second Carl Van Vechten portrait of Delaney, from the Library of Congress collection (LCCN 2004662791), public domain. ([Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Beauford_Delaney_LCCN2004662791.jpg); [LOC](https://www.loc.gov/item/2004662791/))</figcaption>
+</figure>
+
 He formed close friendships with James Baldwin and Henry Miller. In 1953 he moved to Paris and remained there for the rest of his life. His paintings became increasingly nonrepresentational, and he died in Paris on March 26, 1979. ([Smithsonian American Art Museum](https://americanart.si.edu/artist/beauford-delaney-1186); [Johnson Collection](https://thejohnsoncollection.org/artist/beauford-delaney); [Wikipedia](https://en.wikipedia.org/wiki/Beauford_Delaney))
 
 The Studio Museum in Harlem held a retrospective in 1978. SAAM identifies it as the start of its Black Master series; the Johnson Collection likewise dates the retrospective to 1978. ([Smithsonian American Art Museum](https://americanart.si.edu/artist/beauford-delaney-1186); [Johnson Collection](https://thejohnsoncollection.org/artist/beauford-delaney))
 
 ## Work
+
+> Note on images: Delaney died in 1979, so his paintings remain under copyright and none exist as public-domain or CC0 files on Wikimedia Commons. Museums' own photographs of them are rights-reserved, so this page links to the museum records rather than embedding their images.
 
 Delaney's New York years produced street scenes and gatherings: *The Picnic* (1940, oil on canvas), recorded by the Studio Museum's 2015 *In Profile* exhibition and the Michael Rosenfeld Gallery; *Can Fire in the Park* (1946, oil on canvas), in the Smithsonian American Art Museum since 1989 (accession 1989.23), its object record describing a group of men gathered around a fire; and *Greene Street* (1940, oil on canvas), held by the Museum of Fine Arts, Boston — the MFA and its Google Arts & Culture object entry record the title, date, and medium, and SAAM notes that Delaney painted Greene Street repeatedly. ([Studio Museum](https://www.studiomuseum.org/exhibitions/in-profile); [Michael Rosenfeld Gallery](https://michaelrosenfeld.com/artists/beauford-delaney); [SAAM: *Can Fire in the Park*](https://americanart.si.edu/artwork/can-fire-park-6619); [Wikipedia](https://en.wikipedia.org/wiki/Beauford_Delaney); [MFA](https://www.mfa.org/collections/art-americas/sharing-black-stories); [Google Arts & Culture](https://artsandculture.google.com/asset/greene-street-beauford-delaney/4wG0MLcPZfInIQ?hl=en); [SAAM](https://americanart.si.edu/artist/beauford-delaney-1186))
 
