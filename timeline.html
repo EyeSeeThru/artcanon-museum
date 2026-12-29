@@ -1,0 +1,56 @@
+---
+permalink: /timeline/
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} — timeline</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-weight:600; letter-spacing:-0.02em; margin-bottom:4px; }
+  h2 { font-size:18px; color:#8a8a8a; font-weight:500; text-transform:uppercase; letter-spacing:0.08em; margin-top:36px; }
+  .accent { color:#e5484d; }
+  .muted { color:#8a8a8a; }
+  a { color:#e5484d; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  ul { list-style:none; padding:0; }
+  li { padding:10px 0; border-bottom:1px solid #1e1e1e; }
+  .meta { color:#8a8a8a; font-size:14px; }
+  .back { margin-top:40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Timeline</h1>
+  <p class="muted">Live exhibits placed on the artists' birth decades — from the early-American generation to today. Lifespans shown where the roster records them.</p>
+  {% assign decades = "1750|1760|1770|1780|1790|1800|1810|1820|1830|1840|1850|1860|1870|1880|1890|1900|1910|1920|1930|1940|1950|1960|1970|1980|1990" | split: "|" %}
+  {% for d in decades %}
+    {% assign decade_start = d | plus: 0 %}
+    {% assign decade_end = decade_start | plus: 9 %}
+    {% assign shown = site.exhibits | where_exp: "e", "false" %}
+    {% for e in site.exhibits %}
+      {% assign ea = site.data.artists | where: "name", e.artist | first %}
+      {% if ea and ea.birthYear >= decade_start and ea.birthYear <= decade_end %}
+        {% assign shown = shown | push: e %}
+      {% endif %}
+    {% endfor %}
+    {% assign roster_count = site.data.artists | where_exp: "a", "a.birthYear >= decade_start and a.birthYear <= decade_end" | size %}
+    {% if shown.size > 0 %}
+      <h2>{{ d }}s <span class="meta">· {{ shown.size }} on exhibit · {{ roster_count }} in roster</span></h2>
+      <ul>
+      {% for e in shown %}
+        {% assign ea = site.data.artists | where: "name", e.artist | first %}
+        <li><a href="{{ e.url | relative_url }}">{{ e.artist }}</a> <span class="meta">{% if ea and ea.birthYear and ea.deathYear %}({{ ea.birthYear }}–{{ ea.deathYear }}) · {% endif %}{{ e.title }} · {{ e.date | date: "%B %-d, %Y" }}</span></li>
+      {% endfor %}
+      </ul>
+    {% endif %}
+  {% endfor %}
+  <p class="back"><a href="{{ site.baseurl }}/movements/">Movements</a> · <a href="{{ site.baseurl }}/artists/">Artist index</a> · <a href="{{ site.baseurl }}/collections/">Collections</a> · <a href="{{ site.baseurl }}/search/">Search</a> · <a href="{{ site.baseurl }}/">← Back to today's exhibit</a></p>
+</div>
+</body>
+</html>
