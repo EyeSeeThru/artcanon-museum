@@ -30,17 +30,26 @@ permalink: /timeline/
   <p class="muted">Live exhibits placed on the artists' birth decades — from the early-American generation to today. Lifespans shown where the roster records them.</p>
   {% assign decades = "1750|1760|1770|1780|1790|1800|1810|1820|1830|1840|1850|1860|1870|1880|1890|1900|1910|1920|1930|1940|1950|1960|1970|1980|1990" | split: "|" %}
   {% for d in decades %}
-    {% assign decade_start = d | plus: 0 %}
-    {% assign decade_end = decade_start | plus: 9 %}
+    {% assign key_now = d | plus: 0 | divided_by: 10 %}
     {% assign shown = site.exhibits | where_exp: "e", "false" %}
-    {% assign decade_artists = site.data.artists | where_exp: "a", "a.birthYear >= decade_start and a.birthYear <= decade_end" | map: "name" %}
+    {% assign rc = 0 %}
     {% for e in site.exhibits %}
-      {% if decade_artists contains e.artist %}
-        {% assign shown = shown | push: e %}
+      {% assign ea = site.data.artists | where: "name", e.artist | first %}
+      {% if ea %}
+        {% assign dk = ea.birthYear | plus: 0 | divided_by: 10 %}
+        {% if dk == key_now %}
+          {% assign shown = shown | push: e %}
+        {% endif %}
       {% endif %}
     {% endfor %}
     {% if shown.size > 0 %}
-      <h2>{{ d }}s <span class="meta">· {{ shown.size }} on exhibit · {{ decade_artists.size }} in roster</span></h2>
+      {% for a in site.data.artists %}
+        {% assign dk = a.birthYear | plus: 0 | divided_by: 10 %}
+        {% if dk == key_now %}
+          {% assign rc = rc | plus: 1 %}
+        {% endif %}
+      {% endfor %}
+      <h2>{{ d }}s <span class="meta">· {{ shown.size }} on exhibit · {{ rc }} in roster</span></h2>
       <ul>
       {% for e in shown %}
         {% assign ea = site.data.artists | where: "name", e.artist | first %}
