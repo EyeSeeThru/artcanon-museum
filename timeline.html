@@ -33,15 +33,14 @@ permalink: /timeline/
     {% assign decade_start = d | plus: 0 %}
     {% assign decade_end = decade_start | plus: 9 %}
     {% assign shown = site.exhibits | where_exp: "e", "false" %}
+    {% assign decade_artists = site.data.artists | where_exp: "a", "a.birthYear >= decade_start and a.birthYear <= decade_end" | map: "name" %}
     {% for e in site.exhibits %}
-      {% assign ea = site.data.artists | where: "name", e.artist | first %}
-      {% if ea and ea.birthYear >= decade_start and ea.birthYear <= decade_end %}
+      {% if decade_artists contains e.artist %}
         {% assign shown = shown | push: e %}
       {% endif %}
     {% endfor %}
-    {% assign roster_count = site.data.artists | where_exp: "a", "a.birthYear >= decade_start and a.birthYear <= decade_end" | size %}
     {% if shown.size > 0 %}
-      <h2>{{ d }}s <span class="meta">· {{ shown.size }} on exhibit · {{ roster_count }} in roster</span></h2>
+      <h2>{{ d }}s <span class="meta">· {{ shown.size }} on exhibit · {{ decade_artists.size }} in roster</span></h2>
       <ul>
       {% for e in shown %}
         {% assign ea = site.data.artists | where: "name", e.artist | first %}
