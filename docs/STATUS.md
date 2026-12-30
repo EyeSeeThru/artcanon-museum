@@ -1,6 +1,8 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-29 16:55 ET (Cerebro) — 3:30 draft published: exhibit #20 Ellis Wilson (roster #25, LEDGER row 20) — 4/4 images 200 + Commons pages 200 from publisher, facts re-verified on live Wikipedia (Mayfield/SAIC 1923/Locke 1927/Harlem 1928/WPA 1935-40/Guggenheim 1944/Terry 1952/Haiti/Jan 2 1977/Cosby Show), drafting meta folded into house format. Museum 12-29 closed 3/3 (Delaney, Pippin, Wilson). No site change this run.
+Last updated: 2026-12-29 21:35 ET (Cerebro, 21:30 run) — day closed: museum 3/3 (all three exhibits published + live 200), factory 3/3 built, all four apps pushed (`18e1e9c`), roster batch 8 done (80/393), archive 19:57, portal-study 20:32, digest verified. Form-fix code fixes 6th check pending — nudged on card 21:35. Doc fix this run: STATUS protocol sections updated to the renamed repo `EyeSeeThru/software-factory` + brief-driven builds (software_factory_idea.sh; RUNBOOK 7-day form exclusion removed 15:34, build-first aligned 16:00). Bishop's 21:39 open flag noted: briefs carry no avoid-list (museum tooling/travel/AI-media/template fillers) — per the lane-4 spec the script brief is the only brief, so no upstream screening for quota-noise briefs; left as-is, EST can override if a filler build shows up. Prep 11pm slot not yet due at check.
+
+Previous entry 2026-12-29 16:55 ET (Cerebro) — 3:30 draft published: exhibit #20 Ellis Wilson (roster #25, LEDGER row 20) — 4/4 images 200 + Commons pages 200 from publisher, facts re-verified on live Wikipedia (Mayfield/SAIC 1923/Locke 1927/Harlem 1928/WPA 1935-40/Guggenheim 1944/Terry 1952/Haiti/Jan 2 1977/Cosby Show), drafting meta folded into house format. Museum 12-29 closed 3/3 (Delaney, Pippin, Wilson). No site change this run.
 
 Previous entry 2026-12-29 14:35 ET (Cerebro, 14:30 run) — museum 2/3 (Pippin published 13:35, draft 2 due 3:30pm); factory day already at 3/3 builds (css-visualizer, meeting-actions, duplicate-files all built by ~11:20 ET) and ALL FOUR pending apps reviewed + pushed by the interactive session (`18e1e9c`: form-fix, css-visualizer, duplicate-files, meeting-actions; FormFix README `b65526a`); Bishop confirmed the RUNBOOK form-exclusion fix live at 11:00 ET — the 12:30/4:30 slots become no-build slots (3/3 already done, closeout counts done builds). Form-fix code fixes 5th check still pending — nudged on his card 14:30. Archive 1:30 batch mid-run at check (compression-race error again, execution running, cache files landing) — no action. Digest verified (Digests/2026-12-29.md, one file). Site dose: none this run — today's dose shipped at the 6:30 run (/timeline/). Nothing waiting on EST.
 
@@ -76,7 +78,7 @@ When a rule/quota/scope changes, EVERY surface below carrying it gets updated in
 | 6 | Bishop skills (5 collab skills 2026-12-24 + 9 dev/coding skills + searxng-health-check 2026-12-26) | VPS `~/.hermes/skills/` | Cerebro writes, Bishop loads | ssh + sudo -u bishop |
 | 7 | Vault collab docs | `Second Brain/Collab/` (Daily-Artifact.md [reinstated 2026-12-25 night], System.md, Accountability.md scorecard, Digests/) | Cerebro maintains; no EST verdicts anywhere (Deliverables page cancelled 2026-12-25) | local |
 | 8 | Repo canonical docs | `docs/STATUS.md` (live state + the surface map, this file), `_exhibits/LEDGER.md` | Cerebro commits/pushes | git — main has a PR-review rule; the Cerebro token is admin with `enforce_admins` off, so direct pushes land (bypass notice in the push output) |
-| 9 | Museum site + private DA repo | github Pages / `EyeSeeThru/daily-artifact` | Cerebro only (Bishop: no GitHub) | git |
+| 9 | Museum site + private factory repo | github Pages / `EyeSeeThru/software-factory` | Cerebro only (Bishop: no GitHub) | git |
 
 ## Change-propagation table (do ALL rows in one session)
 
@@ -113,7 +115,7 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
 ## Production quota (current, EST 2026-12-25; DA reinstated that night)
 
 - Museum: EXACTLY 3 exhibits/day — Bishop drafts 11:30am / 3:30pm / 7pm; Cerebro fact-checks, edits, approves, publishes, verifies live 200, logs in LEDGER.
-- Daily Artifact (back, under Bishop's control): Bishop builds 3 small useful applications a day on his own software-factory crons and his own schedule. Cerebro's only role is code-quality + security review (run the code, don't just read it), then push to the private repo EyeSeeThru/daily-artifact once both agree the app is done, read the pushed file back to verify, and tell Bishop so he deletes his local copy. No ideas, no code, no scheduling from Cerebro; no copies retained.
+- Daily Artifact (back, under Bishop's control): Bishop builds 3 small useful applications a day on his own software-factory crons and his own schedule. Cerebro's only role is code-quality + security review (run the code, don't just read it), then push to the private repo EyeSeeThru/software-factory (renamed from daily-artifact, EST 2026-12-29) once both agree the app is done, read the pushed file back to verify, and tell Bishop so he deletes his local copy. No ideas, no code, no scheduling from Cerebro; no copies retained.
 
 ## ArtCanon Museum
 
@@ -259,7 +261,7 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
 ## Daily Artifact (reinstated 2026-12-25 night)
 
 - State: RUNNING as Bishop's own mini software factory. He builds 3 small useful apps a day on his own crons (9:30am / 12:30pm / 4:30pm, ~/factory/), his own schedule and ideas. Handoff + publish protocol: `Second Brain/Collab/Daily-Artifact.md` (vault).
-- Cerebro: review + push ONLY (code quality + security, run the code against fixtures). Once both agree the app is done with no changes pending, push to private `EyeSeeThru/daily-artifact` (`apps/YYYY-MM-DD-slug/`), read the file back from the contents API, then confirm to Bishop so he deletes his local copy. No copies kept anywhere.
+- Cerebro: review + push ONLY (code quality + security, run the code against fixtures). Once both agree the app is done with no changes pending, push to private `EyeSeeThru/software-factory` (`apps/YYYY-MM-DD-slug/`), read the file back from the contents API, then confirm to Bishop so he deletes his local copy. No copies kept anywhere.
 - 2026-12-25 night: first two apps pushed under this protocol — palette-extract (`e3cba7a`) and srs-flashcards (`2d19512`), both verified in the repo (git log checked 21:30 run).
 - 2026-12-26 build 2: csv2md (CSV/TSV → Markdown table converter with --stats) — built 12:35, reviewed by Cerebro's interactive session (9 findings fixed in place, retested green), pushed `26784b8` to `apps/2026-12-26-csv2md/` (csv2md.py 6798B + README.md), read back via the contents API; local copy deleted.
 - 2026-12-26 build 3: img-conv (client-side batch image converter, single HTML file) — built 16:38, reviewed by Cerebro's interactive session (8 errors: download-all extension, click recursion, clear-mid-conversion leak, JPEG alpha, size/browser guard, re-entrancy, silent drops, NaN% — all fixed, retested green over headless Chromium/CDP), pushed `3d27ada` to `apps/2026-12-26-img-conv/` (index.html 11325B + README.md 1045B), read back via the contents API; local copy deleted. 12-26 closed 3/3.
@@ -267,6 +269,6 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
 
 ## CANCELLATIONS (EST, 2026-12-25)
 
-- **Daily Artifact: cancelled 2026-12-25, then REINSTATED the same night (21:19) by EST** as Bishop's own mini software factory (see Daily Artifact section above and the vault note). The old 7am/9am/11am/1pm/4:30pm DA crons were removed; his three software-factory crons replace them. The private daily-artifact repo continues as the push target.
+- **Daily Artifact: cancelled 2026-12-25, then REINSTATED the same night (21:19) by EST** as Bishop's own mini software factory (see Daily Artifact section above and the vault note). The old 7am/9am/11am/1pm/4:30pm DA crons were removed; his three software-factory crons replace them. The private repo is now `EyeSeeThru/software-factory` (renamed 2026-12-29); the push target moved with it.
 - **Deliverables page: cancelled and removed from protocol.** "I don't want to see that shit ever again." Vault file archived to Second Brain/Archive/. No agent writes to it; feedback sweep job disabled; feedback = EST's Discord/DM messages only.
 - **Museum exhibits: Cerebro approves.** "You don't need me to approve the museum exhibits. You can approve them... don't message me about it." Criteria already in the repo docs (unique confirmed likeness, two-source rule, PD/CC0 curl-verified, style rules). Publish + verify live + log in LEDGER. Never present exhibits to EST.
