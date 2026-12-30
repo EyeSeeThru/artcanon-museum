@@ -42,6 +42,10 @@ for f in "${files[@]}"; do
       # liquid local asset, e.g. {{ '/assets/x.jpg' | relative_url }}
       asset=$(echo "$src" | sed "s/.*{{ *'//;s/' *|.*//;s/^'//;s/' *}}//")
       [ -f ".${asset}" ] || echo "FAIL: $f: local asset missing on disk: $asset"
+    elif echo "$src" | grep -qE '^/'; then
+      # baseurl-absolute local asset, e.g. /artcanon-museum/assets/works/x.jpg
+      asset=$(echo "$src" | sed 's|^/artcanon-museum/||')
+      [ -f "./${asset}" ] || echo "FAIL: $f: local asset missing on disk: $src"
     else
       echo "$src" | grep -qE "$approved" || echo "FAIL: $f: image not from an approved host: $src"
     fi
