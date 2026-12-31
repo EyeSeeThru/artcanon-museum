@@ -11,7 +11,7 @@
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:description" content="ArtCanon Museum exhibit on {{ page.title }}.">
-<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
 {% assign og_img = content | split: 'src="' %}{% if og_img.size > 1 %}{% assign og_img = og_img[1] | split: '"' | first %}{% unless og_img contains '://' %}{% assign og_img = og_img | prepend: site.baseurl %}{% endunless %}
 <meta property="og:image" content="{{ og_img }}">{% endif %}
 <style>
