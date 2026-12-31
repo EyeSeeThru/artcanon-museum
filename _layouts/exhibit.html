@@ -7,6 +7,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="alternate" type="application/rss+xml" title="ArtCanon Museum — Exhibits" href="/artcanon-museum/feed.xml">
 <title>{{ page.title }} — {{ site.title }}</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:description" content="ArtCanon Museum exhibit on {{ page.title }}.">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+{% assign og_img = content | split: 'src="' %}{% if og_img.size > 1 %}{% assign og_img = og_img[1] | split: '"' | first %}{% unless og_img contains '://' %}{% assign og_img = og_img | prepend: site.baseurl %}{% endunless %}
+<meta property="og:image" content="{{ og_img }}">{% endif %}
 <style>
   :root { color-scheme: dark; }
   body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
