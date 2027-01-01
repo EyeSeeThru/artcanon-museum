@@ -1,0 +1,22 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://eyeseethru.github.io/artcanon-museum/</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+  </url>
+  {% for p in site.html_pages %}{% unless p.url contains 'feed' or p.url contains 'sitemap' or p.url contains 'search.json' %}
+  <url>
+    <loc>https://eyeseethru.github.io/artcanon-museum{{ p.url }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+  </url>
+  {% endunless %}{% endfor %}
+  {% for e in site.exhibits %}
+  <url>
+    <loc>https://eyeseethru.github.io/artcanon-museum{{ e.url }}</loc>
+    <lastmod>{{ e.date | date_to_xmlschema }}</lastmod>
+  </url>
+  {% endfor %}
+</urlset>
