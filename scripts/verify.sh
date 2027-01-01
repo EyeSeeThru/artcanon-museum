@@ -97,4 +97,7 @@ for f in _drafts/20*.md _drafts/**/*.20*.md; do
   head -1 "$f" | grep -q '^---$' || note "draft $f: no frontmatter"
 done
 
+echo "== 6. exhibit lint (static checks + image content-type)"
+python3 tools/exhibit_lint.py || fail=1
+
 if [ "$fail" -eq 0 ]; then echo "VERIFY OK"; else echo "VERIFY FAILED"; exit 1; fi

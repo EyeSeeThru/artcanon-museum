@@ -44,19 +44,19 @@ Robert S. Duncanson. River Scene, 1867–71. The Art Institute of Chicago
 
 Duncanson is counted a second-generation Hudson River School painter and a founder of the Ohio River Valley landscape tradition, inspired by Thomas Cole and mentored by William Louis Sonntag. His career ran on an abolitionist network — Avery, Longworth, and supporters in Britain and England — as a free Black man in antebellum America. His Montreal period (1863–65) preceded and influenced Canadian landscape painting. He is considered the first African-American artist to be internationally known; after his death in 1872 his name faded into obscurity until art historians such as Ketner restored his reputation in the twentieth century, reading his rise "from a humble housepainter to recognition in the arts" as the emergence of the African-American artist.
 
-Artist page in the BVAA: https://artist-portal-rust.vercel.app/artist-index
+Artist page in the BVAA: [artist-portal-rust.vercel.app/artist-index](https://artist-portal-rust.vercel.app/artist-index)
 
 ## Sources
 
-- https://en.wikipedia.org/wiki/Robert_S._Duncanson — birth/death dates and places, family, career chronology, Montreal period, international recognition
-- https://americanart.si.edu/artist/robert-s-duncanson-1353 — SAAM artist record: born Fayette NY 1821, died Detroit MI 1872; active in Cincinnati, England, Scotland, Italy
-- https://americanart.si.edu/blog/inauguration-highlights-rainbow-painting-african-american-artist-duncanson — *Landscape with Rainbow* 1859, SAAM 1983.95.160; "America's best known African American painter in the years surrounding the Civil War"; Montreal move by 1863
-- https://www.smithsonianmag.com/arts-culture/americas-forgotten-landscape-painter-robert-s-duncanson-112952174/ — born c. 1821 Fayette NY; Monroe move as a boy; Avery commission 1848 (*Cliff Mine, Lake Superior*); Sonntag friendship; Claire Perry quotes; Ketner on his legacy; collapse during Detroit installation Oct 1872
-- https://thejohnsoncollection.org/artist/robert-seldon-duncanson/ — first African American artist of national and international recognition; Cincinnati move early 1840s; Sonntag as friend and mentor; died in a Michigan hospital 1872, age 51
-- https://www.metmuseum.org/art/collection/search/10777 — *Landscape with Shepherd*, 1852, Met open access
+- [Robert S. Duncanson — Wikipedia](https://en.wikipedia.org/wiki/Robert_S._Duncanson) — birth/death dates and places, family, career chronology, Montreal period, international recognition
+- [SAAM artist record](https://americanart.si.edu/artist/robert-s-duncanson-1353) — SAAM artist record: born Fayette NY 1821, died Detroit MI 1872; active in Cincinnati, England, Scotland, Italy
+- [SAAM: *Landscape with Rainbow* at the inauguration](https://americanart.si.edu/blog/inauguration-highlights-rainbow-painting-african-american-artist-duncanson) — *Landscape with Rainbow* 1859, SAAM 1983.95.160; "America's best known African American painter in the years surrounding the Civil War"; Montreal move by 1863
+- [Smithsonian Magazine: America's forgotten landscape painter](https://www.smithsonianmag.com/arts-culture/americas-forgotten-landscape-painter-robert-s-duncanson-112952174/) — born c. 1821 Fayette NY; Monroe move as a boy; Avery commission 1848 (*Cliff Mine, Lake Superior*); Sonntag friendship; Claire Perry quotes; Ketner on his legacy; collapse during Detroit installation Oct 1872
+- [The Johnson Collection](https://thejohnsoncollection.org/artist/robert-seldon-duncanson/) — first African American artist of national and international recognition; Cincinnati move early 1840s; Sonntag as friend and mentor; died in a Michigan hospital 1872, age 51
+- [Met: *Landscape with Shepherd*](https://www.metmuseum.org/art/collection/search/10777) — *Landscape with Shepherd*, 1852, Met open access
 - https://www.metmuseum.org/art/collection/search/17897 — *Landscape with Cows Watering in a Stream*, 1871, Met open access
 - https://www.artic.edu/artworks/270236 — *River Scene*, 1867–71, Art Institute of Chicago open access
-- https://commons.wikimedia.org/wiki/File:Landscape_with_Rainbow_SAAM-1983.95.160_1.tiff — rainbow image, public domain
-- https://commons.wikimedia.org/wiki/File:RobertDuncanson-On_St_Annes_East_Canada_1863.jpg — St. Annes image, public domain
+- [Commons: *Landscape with Rainbow* file](https://commons.wikimedia.org/wiki/File:Landscape_with_Rainbow_SAAM-1983.95.160_1.tiff) — rainbow image, public domain
+- [Commons: *On St. Annes* file](https://commons.wikimedia.org/wiki/File:RobertDuncanson-On_St_Annes_East_Canada_1863.jpg) — St. Annes image, public domain
 - https://www.biographi.ca/bioimages/original.4191.jpg — portrait of the artist: Notman photograph, Montreal, 1864, McCord Museum acc. I-11978.1, hosted by the Dictionary of Canadian Biography; depiction confirmed via the McCord accession number and DCB entry
 - BVAA roster data: EyeSeeThru/artist-portal `src/data/artists.json` + `src/sources.json` (id `robert-duncanson`)
