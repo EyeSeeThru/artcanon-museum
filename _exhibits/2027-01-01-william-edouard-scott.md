@@ -33,6 +33,10 @@ In 1943 a national mural competition selected Scott's design *Douglass Appealing
 
 Scott died in Chicago on May 15, 1964. ([Wikipedia](https://en.wikipedia.org/wiki/William_Edouard_Scott); [Encyclopedia of Indianapolis](https://indyencyclopedia.org/william-edouard-scott); [Chicago Public Library](https://www.chipublib.org/fa-william-edouard-scott-papers))
 
+## Work
+
+*Rainy Night at Étaples* (1912), an impressionist street scene, is now at the Indianapolis Museum of Art. A group of Black Indianapolis residents purchased the painting and presented it to the Herron Art Institute in 1913. ([Encyclopedia of Indianapolis](https://indyencyclopedia.org/william-edouard-scott); [Wikipedia](https://en.wikipedia.org/wiki/William_Edouard_Scott))
+
 <figure>
   <a href="https://commons.wikimedia.org/wiki/File:Scott-Rainy_Night.jpg">
     <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Scott-Rainy_Night.jpg" alt="Rainy Night at Etaples, 1912, by William Edouard Scott" width="900">
@@ -40,17 +44,13 @@ Scott died in Chicago on May 15, 1964. ([Wikipedia](https://en.wikipedia.org/wik
   <figcaption>*Rainy Night at Etaples*, 1912, by William Edouard Scott, Indianapolis Museum of Art. The Commons scan is tagged public domain. ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Scott-Rainy_Night.jpg); [Encyclopedia of Indianapolis](https://indyencyclopedia.org/william-edouard-scott))</figcaption>
 </figure>
 
-## Work
-
-*Rainy Night at Étaples* (1912), an impressionist street scene, is now at the Indianapolis Museum of Art. A group of Black Indianapolis residents purchased the painting and presented it to the Herron Art Institute in 1913. ([Encyclopedia of Indianapolis](https://indyencyclopedia.org/william-edouard-scott); [Wikipedia](https://en.wikipedia.org/wiki/William_Edouard_Scott))
-
 *Douglass Appealing to President Lincoln* (1943) is a mural for the Recorder of Deeds Building in Washington, D.C., selected in a national competition; Scott was the only Black artist chosen. Frederick Douglass was a recurring figure in Scott's work. ([Wikipedia](https://en.wikipedia.org/wiki/William_Edouard_Scott); [Encyclopedia of Indianapolis](https://indyencyclopedia.org/william-edouard-scott); [Illinois Historical Art Project essay](https://www.illinoisart.org/essays/william-edouard-scott))
 
 <figure>
   <a href="https://commons.wikimedia.org/wiki/File:%22Frederick_Douglass_appealing_to_President_Lincoln_and_his_cabinet_to_enlist_Negroes%2C%22_mural_by_William_Edouard_Scott%2C_at_the_Recorder_of_Deeds_building%2C_built_in_1943._515_D_St.%2C_NW%2C_Washington%2C_D.C_LCCN2010641714.tif">
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%22Frederick_Douglass_appealing_to_President_Lincoln_and_his_cabinet_to_enlist_Negroes%2C%22_mural_by_William_Edouard_Scott%2C_at_the_Recorder_of_Deeds_building%2C_built_in_1943._515_D_St.%2C_NW%2C_Washington%2C_D.C_LCCN2010641714.tif" alt="Frederick Douglass appealing to President Lincoln and his cabinet to enlist Negroes, 1943 mural by William Edouard Scott at the Recorder of Deeds building" width="900">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%22Frederick_Douglass_appealing_to_President_Lincoln_and_his_cabinet_to_enlist_Negroes%2C%22_mural_by_William_Edouard_Scott%2C_at_the_Recorder_of_Deeds_building%2C_built_in_1943._515_D_St.%2C_NW%2C_Washington%2C_D.C_LCCN2010641714.tif?width=900" alt="Frederick Douglass appealing to President Lincoln and his cabinet to enlist Negroes, 1943 mural by William Edouard Scott at the Recorder of Deeds building" width="900">
   </a>
-  <figcaption>"Frederick Douglass appealing to President Lincoln and his cabinet to enlist Negroes," 1943 mural by William Edouard Scott at the Recorder of Deeds building, 515 D Street NW, Washington, D.C. Library of Congress photograph (Carol M. Highsmith collection), public domain. ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%22Frederick_Douglass_appealing_to_President_Lincoln_and_his_cabinet_to_enlist_Negroes%2C%22_mural_by_William_Edouard_Scott%2C_at_the_Recorder_of_Deeds_building%2C_built_in_1943._515_D_St.%2C_NW%2C_Washington%2C_D.C_LCCN2010641714.tif); [Library of Congress](https://www.loc.gov/pictures/item/2010641714/))</figcaption>
+  <figcaption>"Frederick Douglass appealing to President Lincoln and his cabinet to enlist Negroes," 1943 mural by William Edouard Scott at the Recorder of Deeds building, 515 D Street NW, Washington, D.C. Library of Congress photograph (Carol M. Highsmith collection), public domain. ([Library of Congress](https://www.loc.gov/pictures/item/2010641714/))</figcaption>
 </figure>
 
 His Haitian period produced *Night Turtle Fishing* (1931), a painting of four Haitian men working on the water, and *Haitian Market* (1950), a market scene from his Haitian subjects. In Chicago's Bronzeville district, he painted several prominent murals at the Wabash Avenue YMCA, restored by The Renaissance Collaborative and now part of a Historic Landmark. ([Wikipedia](https://en.wikipedia.org/wiki/William_Edouard_Scott); [Encyclopedia of Indianapolis](https://indyencyclopedia.org/william-edouard-scott))
