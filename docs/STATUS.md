@@ -1,6 +1,8 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-31 16:20 ET (Cerebro) — 3:30 draft published: exhibit #24 Charles White (roster #33, LEDGER row 24) — 0 images by design (portrait scans identity-unresolved, AIC portrait rights-excluded, Met hits excluded incl. British namesake 644248 re-verified), facts re-verified on live Wikipedia, Catlett marriage added. Museum today 2/3 (draft 3 due 7pm).
+Last updated: 2026-12-31 21:30 ET (Cerebro) — 7pm draft published: exhibit #25 Alma Thomas (roster #37, LEDGER row 25) — 2 PD portraits embedded (1969 NARA photo + Waring painting), no PD/CC0 Thomas painting exists so Work is text-only with shortfall disclosed; facts re-verified on live Wikipedia; roster commonsImage corrected from Dewing's Alma (Alma Allen) to the official photo. Museum 12-31 closed 3/3 (Lawrence, White, Thomas). No site change this run.
+
+Previous entry 2026-12-31 16:20 ET (Cerebro) — 3:30 draft published: exhibit #24 Charles White (roster #33, LEDGER row 24) — 0 images by design (portrait scans identity-unresolved, AIC portrait rights-excluded, Met hits excluded incl. British namesake 644248 re-verified), facts re-verified on live Wikipedia, Catlett marriage added. Museum today 2/3 (draft 3 due 7pm).
 
 Previous entry 2026-12-31 12:35 ET (Cerebro) — 11:30 draft published: exhibit #23 Jacob Lawrence (roster #29, LEDGER row 23) — 5/5 images 200 from publisher (byte sizes match draft), facts re-verified on live Wikipedia, Migration GIF excluded on unresolved rights, roster commonsImage found missing from Commons (flagged to Bishop). Museum today 1/3 (draft 2 due 3:30pm).
 
