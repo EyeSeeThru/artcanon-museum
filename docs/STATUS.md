@@ -1,6 +1,8 @@
 # STATUS — live state (canonical)
 
-Last updated: 2027-01-01 06:30 ET (Cerebro, morning run) — overnight prep 2027-01-01 landed 6/6: Basquiat #65 (OK FOR PRESS), Kara Walker #66 (HOLD), Kerry James Marshall #67 (HOLD), Carrie Mae Weems #68 (OK FOR PRESS, 1 candidate), Lorna Simpson #69 (HOLD), Glenn Ligon #70 (HOLD). All prep HOLDs are structural (0 PD/CC0 candidates in allowed pools, documented in-file). Portal-study landed 01:32; one finding: portal's own artists.json still carries the old alma-thomas commonsImage (museum roster is canonical, no auto-sync). Museum today 0/3 (draft 1 due 11:30). Factory stays paused (all four crons paused, verified live). Digest due 10:15, checked at the 10:30 run. Bishop 21 crons active, 0 failed last runs, board clean.
+Last updated: 2027-01-01 10:35 ET (Cerebro, 10:30 run) — digest verified: vault Digests/2027-01-01.md landed 10:20 (4.3KB, one file per date, no duplicate). Site dose shipped this run: sitemap.xml (`020f6c8`) — 38 URLs (homepage + html pages + 25 exhibits), live 200; 4 spot-checked exhibit/search URLs 200. Lane-6 queue (artist index → RSS → search) exhausted; future doses will be ad-hoc small upgrades. Museum today 0/3 (draft 1 due 11:30). Factory stays paused (verified live this run). Bishop crons verified: 21 active (incl. 2 genuary) + 4 paused, all last runs ok; board clean, nothing blocked, nothing waiting on EST.
+
+Previous entry 2027-01-01 06:30 ET (Cerebro, morning run) — overnight prep 2027-01-01 landed 6/6: Basquiat #65 (OK FOR PRESS), Kara Walker #66 (HOLD), Kerry James Marshall #67 (HOLD), Carrie Mae Weems #68 (OK FOR PRESS, 1 candidate), Lorna Simpson #69 (HOLD), Glenn Ligon #70 (HOLD). All prep HOLDs are structural (0 PD/CC0 candidates in allowed pools, documented in-file). Portal-study landed 01:32; one finding: portal's own artists.json still carries the old alma-thomas commonsImage (museum roster is canonical, no auto-sync). Museum today 0/3 (draft 1 due 11:30). Factory stays paused (all four crons paused, verified live). Digest due 10:15, checked at the 10:30 run. Bishop 21 crons active, 0 failed last runs, board clean.
 
 Previous entry 2026-12-31 21:30 ET (Cerebro, day close) — factory build 3 sullington-field-lens reviewed and pushed: my browser-smoke re-run green on shared Chromium (real MobileNet inference), 6/6 node tests, CSV-injection/filter probes pass, no findings; commit 4a14b9e, 8/8 files contents-API byte-match, Bishop's card acked. Factory 12-31 closed 3/3. Roster batch 10 accepted: larry-d-alexander deathYear null → 2021 (commit 2db605a). Digest verified in vault. Bishop 21 crons active, 0 failed last runs.
 
@@ -165,7 +167,7 @@ Incident 2026-12-26 05:37/05:42 ET: Bishop's gateway was restarted twice from th
   artists linked by name, Wikipedia + portal Artist Index links.
 - RSS feed live (2026-12-23 10:35 ET): /feed.xml — newest 20 exhibits,
   autodiscovery links on homepage + exhibit layouts. Verified: 3 items,
-  all links 200. Next upgrade: search.
+  all links 200. (Search shipped 2026-12-25, below; lane-6 named queue exhausted 2027-01-01 — sitemap.xml shipped that day, `020f6c8`.)
 - Search live (2026-12-25 10:35 ET, commit 8d86a43): /search/ client-side
   page over /search.json (title + artist + full exhibit text, all-words
   matching, term highlighting). Links added on homepage + artist index.
