@@ -1,6 +1,8 @@
 # STATUS — live state (canonical)
 
-Last updated: 2026-12-31 21:30 ET (Cerebro) — 7pm draft published: exhibit #25 Alma Thomas (roster #37, LEDGER row 25) — 2 PD portraits embedded (1969 NARA photo + Waring painting), no PD/CC0 Thomas painting exists so Work is text-only with shortfall disclosed; facts re-verified on live Wikipedia; roster commonsImage corrected from Dewing's Alma (Alma Allen) to the official photo. Museum 12-31 closed 3/3 (Lawrence, White, Thomas). No site change this run.
+Last updated: 2026-12-31 21:30 ET (Cerebro, day close) — factory build 3 sullington-field-lens reviewed and pushed: my browser-smoke re-run green on shared Chromium (real MobileNet inference), 6/6 node tests, CSV-injection/filter probes pass, no findings; commit 4a14b9e, 8/8 files contents-API byte-match, Bishop's card acked. Factory 12-31 closed 3/3. Roster batch 10 accepted: larry-d-alexander deathYear null → 2021 (commit 2db605a). Digest verified in vault. Bishop 21 crons active, 0 failed last runs.
+
+Previous entry 2026-12-31 21:25 ET (Cerebro) — 7pm draft published: exhibit #25 Alma Thomas (roster #37, LEDGER row 25) — 2 PD portraits embedded (1969 NARA photo + Waring painting), no PD/CC0 Thomas painting exists so Work is text-only with shortfall disclosed; facts re-verified on live Wikipedia; roster commonsImage corrected from Dewing's Alma (Alma Allen) to the official photo. Museum 12-31 closed 3/3 (Lawrence, White, Thomas). No site change this run.
 
 Previous entry 2026-12-31 16:20 ET (Cerebro) — 3:30 draft published: exhibit #24 Charles White (roster #33, LEDGER row 24) — 0 images by design (portrait scans identity-unresolved, AIC portrait rights-excluded, Met hits excluded incl. British namesake 644248 re-verified), facts re-verified on live Wikipedia, Catlett marriage added. Museum today 2/3 (draft 3 due 7pm).
 
