@@ -14,6 +14,18 @@
 <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}{{ page.url }}">
 {% assign og_img = content | split: 'src="' %}{% if og_img.size > 1 %}{% assign og_img = og_img[1] | split: '"' | first %}{% unless og_img contains '://' %}{% assign og_img = og_img | prepend: site.baseurl %}{% endunless %}
 <meta property="og:image" content="{{ og_img }}">{% endif %}
+{% assign json_url = site.url | append: site.baseurl | append: page.url %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.title | jsonify }},
+  "url": {{ json_url | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "publisher": { "@type": "Organization", "name": {{ site.title | jsonify }} }{% if og_img != "" and og_img contains "://" %},
+  "image": {{ og_img | jsonify }}{% endif %}
+}
+</script>
 <style>
   :root { color-scheme: dark; }
   body { background:#0a0a0a; color:#eaeaea; font:16px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; margin:0; }
