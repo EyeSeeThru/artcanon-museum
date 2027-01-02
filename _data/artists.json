@@ -2030,7 +2030,7 @@
   {
     "id": "amalia-amaki",
     "name": "Amalia Amaki",
-    "birthYear": 1959,
+    "birthYear": 1949,
     "deathYear": null,
     "medium": [
       "Painting"
@@ -2069,7 +2069,7 @@
     "id": "nellie-ashford",
     "name": "Nellie Ashford",
     "birthYear": 1943,
-    "deathYear": null,
+    "deathYear": 2026,
     "medium": [
       "Folk Art"
     ],
@@ -2147,7 +2147,7 @@
     "id": "radcliffe-bailey",
     "name": "Radcliffe Bailey",
     "birthYear": 1968,
-    "deathYear": null,
+    "deathYear": 2023,
     "medium": [
       "Sculpture",
       "Collage"
